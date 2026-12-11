@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "EVPlanning"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "87f5b5ea-17ca-4115-b8b3-6d6db97b421d"
+  }
+}

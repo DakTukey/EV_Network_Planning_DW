@@ -1,0 +1,16 @@
+{
+  "national_validation_passed": true,
+  "config_status": "validated_for_declared_scope",
+  "current_documents_link_check_passed": true,
+  "checked_documents": [
+    "README.md",
+    "01_Requirements/YEU_CAU_NGHIEP_VU.md",
+    "00_Documentation/CHOT_NGUON_DU_LIEU.md",
+    "00_Documentation/QUY_TRINH_TRIEN_KHAI.md",
+    "00_Documentation/TU_DIEN_NGUON_VA_LIEN_KET.md",
+    "03_Profile/README.md",
+    "00_Documentation/PHAM_VI_TOAN_QUOC.md"
+  ],
+  "client_date": "2026-11-17",
+  "config_sha256": "006df613f315963ff5f2dfcfca05e8bc65882b6266041eb70d51d11dc9e1046a"
+}

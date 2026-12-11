@@ -1,0 +1,130 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "55ee5b70e6f08e3b1683",
+  "position": {
+    "x": 737,
+    "y": 145,
+    "width": 527,
+    "height": 465,
+    "z": 509,
+    "tabOrder": 509
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Ô bao phủ"
+                    }
+                  },
+                  "Property": "Xã"
+                }
+              },
+              "queryRef": "Ô bao phủ.Xã",
+              "nativeQueryRef": "Xã"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Ô bao phủ"
+                    }
+                  },
+                  "Property": "Ô H3"
+                }
+              },
+              "queryRef": "Ô bao phủ.Ô H3",
+              "nativeQueryRef": "Ô H3"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Ô bao phủ"
+                    }
+                  },
+                  "Property": "Bao phủ"
+                }
+              },
+              "queryRef": "Ô bao phủ.Bao phủ",
+              "nativeQueryRef": "Bao phủ"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Ô bao phủ"
+                    }
+                  },
+                  "Property": "Dữ liệu dân số"
+                }
+              },
+              "queryRef": "Ô bao phủ.Dữ liệu dân số",
+              "nativeQueryRef": "Dữ liệu dân số"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Ô bao phủ"
+                    }
+                  },
+                  "Property": "Dân số phân bổ"
+                }
+              },
+              "queryRef": "Ô bao phủ.Dân số phân bổ",
+              "nativeQueryRef": "Dân số phân bổ"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Ô bao phủ"
+                    }
+                  },
+                  "Property": "Km đường trong ô thiếu phủ"
+                }
+              },
+              "queryRef": "Ô bao phủ.Km đường trong ô thiếu phủ",
+              "nativeQueryRef": "Km đường trong ô thiếu phủ"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Tra dân số phân bổ và km đường theo ô'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

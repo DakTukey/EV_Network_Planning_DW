@@ -1,0 +1,116 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "2f2e50d4be3a4350ad4c",
+  "position": {
+    "x": 18,
+    "y": 175,
+    "z": 193,
+    "height": 425,
+    "width": 1237,
+    "tabOrder": 193
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Ứng viên"
+                    }
+                  },
+                  "Property": "Ứng viên"
+                }
+              },
+              "queryRef": "Ứng viên.Ứng viên",
+              "nativeQueryRef": "Ứng viên"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Ứng viên"
+                    }
+                  },
+                  "Property": "Bán kính"
+                }
+              },
+              "queryRef": "Ứng viên.Bán kính",
+              "nativeQueryRef": "Bán kính"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Ứng viên"
+                    }
+                  },
+                  "Property": "Phủ thêm"
+                }
+              },
+              "queryRef": "Ứng viên.Phủ thêm",
+              "nativeQueryRef": "Phủ thêm"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Ứng viên"
+                    }
+                  },
+                  "Property": "Trùng vùng hiện có"
+                }
+              },
+              "queryRef": "Ứng viên.Trùng vùng hiện có",
+              "nativeQueryRef": "Trùng vùng hiện có"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Ứng viên"
+                    }
+                  },
+                  "Property": "Thứ hạng theo tăng thêm"
+                }
+              },
+              "queryRef": "Ứng viên.Thứ hạng theo tăng thêm",
+              "nativeQueryRef": "Thứ hạng theo tăng thêm"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Giữ tập trạm và tập điểm, so lợi ích và thứ hạng qua 1–3–5 km'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

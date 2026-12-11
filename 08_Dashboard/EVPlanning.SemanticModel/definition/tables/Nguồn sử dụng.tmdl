@@ -1,0 +1,21 @@
+table 'Nguồn sử dụng'
+	lineageTag: 1f52a066-28a2-4465-b8e1-5427c87cb749
+
+	column 'Vai trò'
+		dataType: string
+		lineageTag: 70298c27-f36f-47e8-b532-c759772f437d
+		summarizeBy: none
+		sourceColumn: SourceRole
+
+	column 'Niên đại'
+		dataType: string
+		lineageTag: 99025429-be04-4d15-a12c-99aff7450e8f
+		summarizeBy: none
+		sourceColumn: Vintage
+
+	partition 'Nguồn sử dụng' = m
+		mode: import
+		source = Odbc.Query("dsn=EVPlanningDW_Local", "SELECT v.SourceRole,v.Vintage FROM dbo.SourceVersion v JOIN dbo.SourceSet s ON s.SetKey=1 AND v.VersionKey IN (s.StationVersion,s.TelemetryVersion,s.PopVersion,s.AdminVersion,s.BridgeVersion,s.RoadVersion,s.CandidateVersion)", [CommandTimeout=#duration(0,0,10,0)])
+
+	annotation PBI_ResultType = Table
+

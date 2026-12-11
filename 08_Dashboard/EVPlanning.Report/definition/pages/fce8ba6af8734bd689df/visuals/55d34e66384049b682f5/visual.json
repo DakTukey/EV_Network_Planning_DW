@@ -1,0 +1,144 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "55d34e66384049b682f5",
+  "position": {
+    "x": 18,
+    "y": 500,
+    "width": 1240,
+    "height": 150,
+    "z": 518,
+    "tabOrder": 518
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "So sánh"
+                    }
+                  },
+                  "Property": "Tỉnh"
+                }
+              },
+              "queryRef": "So sánh.Tỉnh",
+              "nativeQueryRef": "Tỉnh"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "So sánh"
+                    }
+                  },
+                  "Property": "Kịch bản"
+                }
+              },
+              "queryRef": "So sánh.Kịch bản",
+              "nativeQueryRef": "Kịch bản"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "So sánh"
+                    }
+                  },
+                  "Property": "Phương án"
+                }
+              },
+              "queryRef": "So sánh.Phương án",
+              "nativeQueryRef": "Phương án"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "So sánh"
+                    }
+                  },
+                  "Property": "Ứng viên"
+                }
+              },
+              "queryRef": "So sánh.Ứng viên",
+              "nativeQueryRef": "Ứng viên"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "So sánh"
+                    }
+                  },
+                  "Property": "Tăng thêm theo phương án"
+                }
+              },
+              "queryRef": "So sánh.Tăng thêm theo phương án",
+              "nativeQueryRef": "Tăng thêm theo phương án"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "So sánh"
+                    }
+                  },
+                  "Property": "Bao phủ sau phương án"
+                }
+              },
+              "queryRef": "So sánh.Bao phủ sau phương án",
+              "nativeQueryRef": "Bao phủ sau phương án"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "So sánh"
+                    }
+                  },
+                  "Property": "Trạng thái"
+                }
+              },
+              "queryRef": "So sánh.Trạng thái",
+              "nativeQueryRef": "Trạng thái"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Mỗi dòng là một phương án trong một tỉnh và một kịch bản'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

@@ -1,0 +1,6 @@
+:ON ERROR EXIT
+USE master;
+GO
+IF DB_ID(N'EVPlanning_Staging') IS NULL EXEC(N'CREATE DATABASE EVPlanning_Staging');
+IF DB_ID(N'EVPlanning_DW') IS NULL EXEC(N'CREATE DATABASE EVPlanning_DW');
+GO

@@ -1,0 +1,387 @@
+[
+  {
+    "path": "interim/canonical/stations/province_code=AC/e0d34e0d013f4c0aa162fc56671d4350-0.parquet",
+    "bytes": 64957,
+    "sha256": "2b38b57cafb27a20f18ba0a0c11eadd8e864707e6eb3057703de3e9eb519cd57"
+  },
+  {
+    "path": "interim/canonical/stations/province_code=AGI/e0d34e0d013f4c0aa162fc56671d4350-0.parquet",
+    "bytes": 76790,
+    "sha256": "1128749a904b0a249938bf1fc54e5aa7772df07dcfe8b5412bce3196f932bb39"
+  },
+  {
+    "path": "interim/canonical/stations/province_code=BDI/e0d34e0d013f4c0aa162fc56671d4350-0.parquet",
+    "bytes": 40319,
+    "sha256": "9e1b104d45a8fa58e41512719eaabd18f3fe67321f52a08a852931861659e9c5"
+  },
+  {
+    "path": "interim/canonical/stations/province_code=BDU/e0d34e0d013f4c0aa162fc56671d4350-0.parquet",
+    "bytes": 67682,
+    "sha256": "ee43b092c98abee297e73a3c7fd310af56411949cac049bc296670d8f1630fa4"
+  },
+  {
+    "path": "interim/canonical/stations/province_code=BGI/e0d34e0d013f4c0aa162fc56671d4350-0.parquet",
+    "bytes": 74574,
+    "sha256": "daa85604e83a0d46d02e897bf349da40de769af3d028277bcb41dfd7950803a4"
+  },
+  {
+    "path": "interim/canonical/stations/province_code=BKA/e0d34e0d013f4c0aa162fc56671d4350-0.parquet",
+    "bytes": 34791,
+    "sha256": "581bb06222a0bc8ab67e1219ce34bc5eb46e984be273264fadb63f763d8be5cd"
+  },
+  {
+    "path": "interim/canonical/stations/province_code=BLI/e0d34e0d013f4c0aa162fc56671d4350-0.parquet",
+    "bytes": 35181,
+    "sha256": "624d4896391aa599c6c0fdbb08333595ab0ad80f385c501eb53d90058832fd2f"
+  },
+  {
+    "path": "interim/canonical/stations/province_code=BNI/e0d34e0d013f4c0aa162fc56671d4350-0.parquet",
+    "bytes": 143698,
+    "sha256": "434c78770f407f324e28b14f8801a4d17f4af6d8e7d7fda49a2c543fd1056b23"
+  },
+  {
+    "path": "interim/canonical/stations/province_code=BPH/e0d34e0d013f4c0aa162fc56671d4350-0.parquet",
+    "bytes": 41882,
+    "sha256": "c55085a3e4b23593a984b07267fa0ea772e2c15654915d556c9691a01c4a24ad"
+  },
+  {
+    "path": "interim/canonical/stations/province_code=BTH/e0d34e0d013f4c0aa162fc56671d4350-0.parquet",
+    "bytes": 43896,
+    "sha256": "9a4f244688c1370358efc487add1934cf42bad3c81716e3a4281d044241f2d4f"
+  },
+  {
+    "path": "interim/canonical/stations/province_code=BTR/e0d34e0d013f4c0aa162fc56671d4350-0.parquet",
+    "bytes": 38163,
+    "sha256": "5225b0e859064070487c651b6cac4f676b1bae07e73c459ddb1a428dcbf095ef"
+  },
+  {
+    "path": "interim/canonical/stations/province_code=CBA/e0d34e0d013f4c0aa162fc56671d4350-0.parquet",
+    "bytes": 48996,
+    "sha256": "0c63d9404842a3e80f96f72ff972420d04308989e6582a918785852cde687140"
+  },
+  {
+    "path": "interim/canonical/stations/province_code=CMA/e0d34e0d013f4c0aa162fc56671d4350-0.parquet",
+    "bytes": 59146,
+    "sha256": "be3ae99c1fd611464a615a26ca38f2b987f0c59771bf2aa3d92ab004f941cc7e"
+  },
+  {
+    "path": "interim/canonical/stations/province_code=CTH/e0d34e0d013f4c0aa162fc56671d4350-0.parquet",
+    "bytes": 72885,
+    "sha256": "101baa9a2936e8fe12792f86e6b70ee37c6f3de050fd6b3a0dfb219a49d4a989"
+  },
+  {
+    "path": "interim/canonical/stations/province_code=DBI/e0d34e0d013f4c0aa162fc56671d4350-0.parquet",
+    "bytes": 49292,
+    "sha256": "7b990fa71eaadb2482a3c60fbe66968307895c5d37301d780ccb3d0b64331311"
+  },
+  {
+    "path": "interim/canonical/stations/province_code=DLA/e0d34e0d013f4c0aa162fc56671d4350-0.parquet",
+    "bytes": 86154,
+    "sha256": "b9327043b69a6cefcb1540286686424c2cea860cea2687f964435661eb27d7fd"
+  },
+  {
+    "path": "interim/canonical/stations/province_code=DNA/e0d34e0d013f4c0aa162fc56671d4350-0.parquet",
+    "bytes": 89082,
+    "sha256": "f5affef7440cbe64f5e12bc84b05ae041f976adb8d9906e5933a710d854b0857"
+  },
+  {
+    "path": "interim/canonical/stations/province_code=DNI/e0d34e0d013f4c0aa162fc56671d4350-0.parquet",
+    "bytes": 156326,
+    "sha256": "af1680968238ecb040bf080a3705e8483f4e5257f45696b1a41f80ed77ba8f17"
+  },
+  {
+    "path": "interim/canonical/stations/province_code=DNO/e0d34e0d013f4c0aa162fc56671d4350-0.parquet",
+    "bytes": 41483,
+    "sha256": "5da45784cfa958475b48776f2aa29b68fccfc2c35557cf69a824777ea0e30940"
+  },
+  {
+    "path": "interim/canonical/stations/province_code=DTH/e0d34e0d013f4c0aa162fc56671d4350-0.parquet",
+    "bytes": 72357,
+    "sha256": "3dd4ac010f60a682903a39a8ce23a7ba1ffe60f919e6d34b8cb75c67ebce9ccc"
+  },
+  {
+    "path": "interim/canonical/stations/province_code=GLA/e0d34e0d013f4c0aa162fc56671d4350-0.parquet",
+    "bytes": 67918,
+    "sha256": "2c4b28b42f93152fe074087bbeb2d18a870c7072cde6693a446555b2d3f34be2"
+  },
+  {
+    "path": "interim/canonical/stations/province_code=HAG/e0d34e0d013f4c0aa162fc56671d4350-0.parquet",
+    "bytes": 37944,
+    "sha256": "9292f56d12bc3eca6311df11b11b264c953e33e849f035ba74c80075cd3921d9"
+  },
+  {
+    "path": "interim/canonical/stations/province_code=HBI/e0d34e0d013f4c0aa162fc56671d4350-0.parquet",
+    "bytes": 45868,
+    "sha256": "b21d7c6842d6100ed85d33ac7b314d724d7d4a43bd0b6602f84080aba7d1b0c2"
+  },
+  {
+    "path": "interim/canonical/stations/province_code=HCM/e0d34e0d013f4c0aa162fc56671d4350-0.parquet",
+    "bytes": 306083,
+    "sha256": "0f52201ac51298985774c8d75ecfd5c9495fa0e2043fdf9c237a75dcb2da3e0c"
+  },
+  {
+    "path": "interim/canonical/stations/province_code=HDU/e0d34e0d013f4c0aa162fc56671d4350-0.parquet",
+    "bytes": 52012,
+    "sha256": "7bccf4d42cc2c1dfd9448a22e4571b8f15e9af99b19232e990c04f1e903a8e32"
+  },
+  {
+    "path": "interim/canonical/stations/province_code=HNA/e0d34e0d013f4c0aa162fc56671d4350-0.parquet",
+    "bytes": 40953,
+    "sha256": "be276570fc3fdb4a8a68b0fbdc7283a075a9754e069c6690ced9dcb9d2fb0c1d"
+  },
+  {
+    "path": "interim/canonical/stations/province_code=HNO/e0d34e0d013f4c0aa162fc56671d4350-0.parquet",
+    "bytes": 407984,
+    "sha256": "cabd20645c8e6782d845fd251002bdac7f93c944f08081804edca24438ac4a76"
+  },
+  {
+    "path": "interim/canonical/stations/province_code=HPH/e0d34e0d013f4c0aa162fc56671d4350-0.parquet",
+    "bytes": 141048,
+    "sha256": "cc9735007dd817ca5e49545edf26f104b1020a04e62e09c1f738a50292588d65"
+  },
+  {
+    "path": "interim/canonical/stations/province_code=HTI/e0d34e0d013f4c0aa162fc56671d4350-0.parquet",
+    "bytes": 73121,
+    "sha256": "f93d386d2f3cda47eaac53c6b54a3c27818916755949b6120235d03fafb43ffd"
+  },
+  {
+    "path": "interim/canonical/stations/province_code=HUG/e0d34e0d013f4c0aa162fc56671d4350-0.parquet",
+    "bytes": 35804,
+    "sha256": "4a0efb6a7f2c8123f0a31498c7553f2615f0fd7e81a3c80ee4aca0d015c36d18"
+  },
+  {
+    "path": "interim/canonical/stations/province_code=HYE/e0d34e0d013f4c0aa162fc56671d4350-0.parquet",
+    "bytes": 137295,
+    "sha256": "f0207af60d38f3b9e483f3a721eb2e0b9486601ecc753fef0a8ba583863def03"
+  },
+  {
+    "path": "interim/canonical/stations/province_code=KGI/e0d34e0d013f4c0aa162fc56671d4350-0.parquet",
+    "bytes": 44903,
+    "sha256": "ff0da1147af4fc6933bdc9d2ef26b53f03c60618f1e9107593ab51cdc1473795"
+  },
+  {
+    "path": "interim/canonical/stations/province_code=KHO/e0d34e0d013f4c0aa162fc56671d4350-0.parquet",
+    "bytes": 67142,
+    "sha256": "9d0aa72238dddb85ab070cef09fdc80a60896b9eca4179201853ad753d26407e"
+  },
+  {
+    "path": "interim/canonical/stations/province_code=KTU/e0d34e0d013f4c0aa162fc56671d4350-0.parquet",
+    "bytes": 36973,
+    "sha256": "c367e795f31ab34b17f5b1e2ecd5d7f2b5766f0d290b681e314d4f454f2a2a1b"
+  },
+  {
+    "path": "interim/canonical/stations/province_code=LAN/e0d34e0d013f4c0aa162fc56671d4350-0.parquet",
+    "bytes": 44002,
+    "sha256": "9e187706537c3d8a8afa2e497c97a00a188032d58084dcd83de2d26480e66193"
+  },
+  {
+    "path": "interim/canonical/stations/province_code=LCA/e0d34e0d013f4c0aa162fc56671d4350-0.parquet",
+    "bytes": 71423,
+    "sha256": "5edb1bb3ce7a153ed9609f15f687eb497c61a313db70299f35b8b0961f455342"
+  },
+  {
+    "path": "interim/canonical/stations/province_code=LCH/e0d34e0d013f4c0aa162fc56671d4350-0.parquet",
+    "bytes": 45707,
+    "sha256": "f1abf2d362ee5a8f215cc87fa41ea20a204c16b7227ea8195ac21f03930a54ca"
+  },
+  {
+    "path": "interim/canonical/stations/province_code=LDO/e0d34e0d013f4c0aa162fc56671d4350-0.parquet",
+    "bytes": 87350,
+    "sha256": "facd2bdb47c167f94351f203e6cb8f04f223df39ba067c1cd43a215987b4d310"
+  },
+  {
+    "path": "interim/canonical/stations/province_code=LSO/e0d34e0d013f4c0aa162fc56671d4350-0.parquet",
+    "bytes": 47626,
+    "sha256": "e77c8f993a158f689b7640c5085d878ff191348f32182cfb0cd19a499456b115"
+  },
+  {
+    "path": "interim/canonical/stations/province_code=NA/e0d34e0d013f4c0aa162fc56671d4350-0.parquet",
+    "bytes": 47125,
+    "sha256": "9e5dbaf5650313b94cf151b5c2db2490ea83aa2c7cc8fda7212a14b59f914b02"
+  },
+  {
+    "path": "interim/canonical/stations/province_code=NAN/e0d34e0d013f4c0aa162fc56671d4350-0.parquet",
+    "bytes": 96590,
+    "sha256": "c6019687b968ddad127cd15e4508d43312280d367e112012081ac0f084eb4211"
+  },
+  {
+    "path": "interim/canonical/stations/province_code=NBI/e0d34e0d013f4c0aa162fc56671d4350-0.parquet",
+    "bytes": 123311,
+    "sha256": "50a10ab473faacb45693a9f7ec2305fd523b7453786bc79bd23377d53b606cec"
+  },
+  {
+    "path": "interim/canonical/stations/province_code=NDI/e0d34e0d013f4c0aa162fc56671d4350-0.parquet",
+    "bytes": 47853,
+    "sha256": "ba54df6d411580235d25fe948a5ae9c44271b173e55a459e6d2357f2137bd584"
+  },
+  {
+    "path": "interim/canonical/stations/province_code=NTH/e0d34e0d013f4c0aa162fc56671d4350-0.parquet",
+    "bytes": 39521,
+    "sha256": "fd748d02af347169648d0341ed76e7587b36eb02b64124cf36571f0e734f8d3a"
+  },
+  {
+    "path": "interim/canonical/stations/province_code=PTH/e0d34e0d013f4c0aa162fc56671d4350-0.parquet",
+    "bytes": 139197,
+    "sha256": "badd1aa5d1f16c45859524b2a34f26f3cbe8985fd2169173490c77a027d7dd83"
+  },
+  {
+    "path": "interim/canonical/stations/province_code=PYE/e0d34e0d013f4c0aa162fc56671d4350-0.parquet",
+    "bytes": 40048,
+    "sha256": "140e2884bf0c387537538788b64f366cb39a2e9af915fa7e54f42725cd198309"
+  },
+  {
+    "path": "interim/canonical/stations/province_code=QBI/e0d34e0d013f4c0aa162fc56671d4350-0.parquet",
+    "bytes": 44102,
+    "sha256": "7774fe8261931025145c050b5db5c3b12e1ccbe36fd2b1184d22bb22728e77aa"
+  },
+  {
+    "path": "interim/canonical/stations/province_code=QNA/e0d34e0d013f4c0aa162fc56671d4350-0.parquet",
+    "bytes": 47244,
+    "sha256": "205a240d05ee65658c3a882f2899958b41a99fc935aa50268e85b30036d3378c"
+  },
+  {
+    "path": "interim/canonical/stations/province_code=QNG/e0d34e0d013f4c0aa162fc56671d4350-0.parquet",
+    "bytes": 54324,
+    "sha256": "6924ed2f9228b9308ea559dfb1a17db8d2bd01ea549aa18a68d55b2c3dc4811f"
+  },
+  {
+    "path": "interim/canonical/stations/province_code=QNI/e0d34e0d013f4c0aa162fc56671d4350-0.parquet",
+    "bytes": 111037,
+    "sha256": "fd72ddcd52c6b29d2e646b53c453f3c6d4403629d3f8d0c2417df52c68bcc8f4"
+  },
+  {
+    "path": "interim/canonical/stations/province_code=QTR/e0d34e0d013f4c0aa162fc56671d4350-0.parquet",
+    "bytes": 73159,
+    "sha256": "ceccce4b34e191de22dc61babf198b9e6d8dbe88880278557582faf61be5eb6f"
+  },
+  {
+    "path": "interim/canonical/stations/province_code=SLA/e0d34e0d013f4c0aa162fc56671d4350-0.parquet",
+    "bytes": 52220,
+    "sha256": "21bcafe70b5ded29f7e50ad53272c8214993d1bf3e6154f0dec8cd33043ef8fd"
+  },
+  {
+    "path": "interim/canonical/stations/province_code=STR/e0d34e0d013f4c0aa162fc56671d4350-0.parquet",
+    "bytes": 39222,
+    "sha256": "c966bcac3a172aabf4f81547b485bb0ca31fb6453c0d99f88b07a203ec8982c2"
+  },
+  {
+    "path": "interim/canonical/stations/province_code=TBI/e0d34e0d013f4c0aa162fc56671d4350-0.parquet",
+    "bytes": 47170,
+    "sha256": "4f76f2284dd567b4e606f2d76a11bcb19313ffce77b05a78d63ac4bebbed53ff"
+  },
+  {
+    "path": "interim/canonical/stations/province_code=TGI/e0d34e0d013f4c0aa162fc56671d4350-0.parquet",
+    "bytes": 42403,
+    "sha256": "945fa743936062a18ce86550cd93f48d1b7b4217266528dad50eaf935cb3aa1d"
+  },
+  {
+    "path": "interim/canonical/stations/province_code=THO/e0d34e0d013f4c0aa162fc56671d4350-0.parquet",
+    "bytes": 123730,
+    "sha256": "ddfe72c847b982fb50808737fc964f756842661842515f863f12300cf7889441"
+  },
+  {
+    "path": "interim/canonical/stations/province_code=TNG/e0d34e0d013f4c0aa162fc56671d4350-0.parquet",
+    "bytes": 108694,
+    "sha256": "d7b4296c641db71d0cf61d31acf7e9659fd7b419b000d129cae843a2428022bd"
+  },
+  {
+    "path": "interim/canonical/stations/province_code=TNI/e0d34e0d013f4c0aa162fc56671d4350-0.parquet",
+    "bytes": 86669,
+    "sha256": "bfbb69e8e7f54972c27301334ac946243d17032c50cb17b84e4219e06cb8bb35"
+  },
+  {
+    "path": "interim/canonical/stations/province_code=TQU/e0d34e0d013f4c0aa162fc56671d4350-0.parquet",
+    "bytes": 67987,
+    "sha256": "150fd9c45a72f6c65f6cba000a5c8225f8e72bb58891bf68b1f72930ccbda76d"
+  },
+  {
+    "path": "interim/canonical/stations/province_code=TTH/e0d34e0d013f4c0aa162fc56671d4350-0.parquet",
+    "bytes": 59224,
+    "sha256": "9ac5c0019b5abefda2204e3f956f18aa2a5831443fe566d8ff7384a76033ec68"
+  },
+  {
+    "path": "interim/canonical/stations/province_code=TVI/e0d34e0d013f4c0aa162fc56671d4350-0.parquet",
+    "bytes": 39299,
+    "sha256": "614219e7764feb1b98fc4b822dbefc655035b2e9c26e3274b0ec0763696826ad"
+  },
+  {
+    "path": "interim/canonical/stations/province_code=VLO/e0d34e0d013f4c0aa162fc56671d4350-0.parquet",
+    "bytes": 69233,
+    "sha256": "883f9733c541d2fcc44772170728690a79fdd87535a785ce7ff34ec71a522532"
+  },
+  {
+    "path": "interim/canonical/stations/province_code=VPH/e0d34e0d013f4c0aa162fc56671d4350-0.parquet",
+    "bytes": 54226,
+    "sha256": "c0e7968c25486e3c15ae57dc7b004b65c90cffb20ad97b06f490fe1db8a9af0d"
+  },
+  {
+    "path": "interim/canonical/stations/province_code=VTU/e0d34e0d013f4c0aa162fc56671d4350-0.parquet",
+    "bytes": 48630,
+    "sha256": "324a9fed760fafde9480b8a02f1a1f8b3357cbf89b9f68df86594758a5b7a6ba"
+  },
+  {
+    "path": "interim/canonical/stations/province_code=YBI/e0d34e0d013f4c0aa162fc56671d4350-0.parquet",
+    "bytes": 38237,
+    "sha256": "8607d28495a65450a8468b2a77725d3ed6b865b0fffdf702aca258fef5a22cf7"
+  },
+  {
+    "path": "interim/worldpop/worldpop_pop_2025_h3.parquet",
+    "bytes": 4270246,
+    "sha256": "14d0f3be2ebd38b66c34e2cb8c88498981a90de79586812bd3a81cf96327a20f"
+  },
+  {
+    "path": "interim/vnsdi/communes.parquet",
+    "bytes": 12839530,
+    "sha256": "069a585c37a3f25f06342a0a2bb061f98a9b3b9cf021087f73ff6d420b028639"
+  },
+  {
+    "path": "interim/admin/cell_commune.parquet",
+    "bytes": 5937019,
+    "sha256": "1465b997eafeb3f17b59dcc4926997c252ce123370721d0b6084d75248755693"
+  },
+  {
+    "path": "interim/osm/osm_roads_h3.parquet",
+    "bytes": 15248161,
+    "sha256": "354f916e8dcc6d1a7fdd9c8e2dc810964ec8a2ea94b6c7fca547aeda7ce2dd54"
+  },
+  {
+    "path": "processed/candidate_sites.parquet",
+    "bytes": 963574,
+    "sha256": "7e1aa846090d43209888ce2bf8a277e1cc900f9273fa75d82cad3580e83d27e9"
+  },
+  {
+    "path": "README.md",
+    "bytes": 12295,
+    "sha256": "0809c259fa881ecf9b2f58e5a526b36d9745523f0885b2895b964218421e7029"
+  },
+  {
+    "path": "raw/MANIFEST.json",
+    "bytes": 22396,
+    "sha256": "8781ae9e08bd8b325b2c3ef0eb9c4ef7e861b26895fb1c8473ccb76323d5b1ab"
+  },
+  {
+    "path": "interim/evcs_timeseries.tar.zst",
+    "bytes": 95728136,
+    "sha256": "efeaddda13dda1ee3fd91983b11d7664e3bb9e492640270dc52794ee9fddef06"
+  },
+  {
+    "path": "raw/worldpop/vnm_pop_2025_CN_100m_R2024B_v1.tif",
+    "bytes": 73771675,
+    "sha256": "4c96bd6bf615870db131f8d465c58efb2d70072b5024d023be2cea8e87cb245a"
+  },
+  {
+    "path": "processed/candidate_sites_qa.json",
+    "bytes": 1217,
+    "sha256": "d9016512ced0b31c27a018d7070bab2b4ed94af964881f42f2af6e597510c6d1"
+  },
+  {
+    "path": "interim/vnsdi/communes_report.json",
+    "bytes": 1409,
+    "sha256": "255252e0ef013b24c70cd164cbcce845efeb6a90d3d3ea9686ced52db375d532"
+  },
+  {
+    "path": "interim/admin/province_crosswalk.csv",
+    "bytes": 2524,
+    "sha256": "b6df57484d2ab3619404ada325ddd6653ebc336c42eb8b0b6c98e49c640eda97"
+  }
+]

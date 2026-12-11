@@ -1,0 +1,395 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Create xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
+  <ObjectDefinition>
+    <Database xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500">
+      <ID>EVPlanning_OLAP</ID>
+      <Name>EVPlanning_OLAP</Name>
+      <Dimensions>
+        <Dimension>
+          <ID>Province</ID>
+          <Name>Province</Name>
+          <Source xsi:type="DataSourceViewBinding">
+            <DataSourceViewID>Planning</DataSourceViewID>
+          </Source>
+          <Attributes>
+            <Attribute>
+              <ID>Province</ID>
+              <Name>Province</Name>
+              <Usage>Key</Usage>
+              <KeyColumns>
+                <KeyColumn>
+                  <DataType>WChar</DataType>
+                  <DataSize>12</DataSize>
+                  <Source xsi:type="ColumnBinding">
+                    <TableID>dbo_ScenarioComparison</TableID>
+                    <ColumnID>ProvinceCode</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <NameColumn>
+                <DataType>WChar</DataType>
+                <DataSize>256</DataSize>
+                <Source xsi:type="ColumnBinding">
+                  <TableID>dbo_ScenarioComparison</TableID>
+                  <ColumnID>ProvinceName</ColumnID>
+                </Source>
+              </NameColumn>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension>
+          <ID>Network</ID>
+          <Name>Network</Name>
+          <Source xsi:type="DataSourceViewBinding">
+            <DataSourceViewID>Planning</DataSourceViewID>
+          </Source>
+          <Attributes>
+            <Attribute>
+              <ID>Network</ID>
+              <Name>Network</Name>
+              <Usage>Key</Usage>
+              <KeyColumns>
+                <KeyColumn>
+                  <DataType>WChar</DataType>
+                  <DataSize>32</DataSize>
+                  <Source xsi:type="ColumnBinding">
+                    <TableID>dbo_ScenarioComparison</TableID>
+                    <ColumnID>Baseline</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <DefaultMember>[Network].[Network].&amp;[OPERATIONAL_CLEAN]</DefaultMember>
+              <IsAggregatable>false</IsAggregatable>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension>
+          <ID>Radius</ID>
+          <Name>Radius</Name>
+          <Source xsi:type="DataSourceViewBinding">
+            <DataSourceViewID>Planning</DataSourceViewID>
+          </Source>
+          <Attributes>
+            <Attribute>
+              <ID>Radius</ID>
+              <Name>Radius</Name>
+              <Usage>Key</Usage>
+              <KeyColumns>
+                <KeyColumn>
+                  <DataType>Integer</DataType>
+                  <Source xsi:type="ColumnBinding">
+                    <TableID>dbo_ScenarioComparison</TableID>
+                    <ColumnID>RadiusKm</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <DefaultMember>[Radius].[Radius].&amp;[3]</DefaultMember>
+              <IsAggregatable>false</IsAggregatable>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension>
+          <ID>Method</ID>
+          <Name>Method</Name>
+          <Source xsi:type="DataSourceViewBinding">
+            <DataSourceViewID>Planning</DataSourceViewID>
+          </Source>
+          <Attributes>
+            <Attribute>
+              <ID>Method</ID>
+              <Name>Method</Name>
+              <Usage>Key</Usage>
+              <KeyColumns>
+                <KeyColumn>
+                  <DataType>WChar</DataType>
+                  <DataSize>8</DataSize>
+                  <Source xsi:type="ColumnBinding">
+                    <TableID>dbo_ScenarioComparison</TableID>
+                    <ColumnID>MethodCode</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <DefaultMember>[Method].[Method].&amp;[B0]</DefaultMember>
+              <IsAggregatable>false</IsAggregatable>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+      </Dimensions>
+      <Cubes>
+        <Cube>
+          <ID>Planning</ID>
+          <Name>Planning</Name>
+          <Dimensions>
+            <Dimension>
+              <ID>Province</ID>
+              <Name>Province</Name>
+              <DimensionID>Province</DimensionID>
+              <Attributes>
+                <Attribute>
+                  <AttributeID>Province</AttributeID>
+                </Attribute>
+              </Attributes>
+            </Dimension>
+            <Dimension>
+              <ID>Network</ID>
+              <Name>Network</Name>
+              <DimensionID>Network</DimensionID>
+              <Attributes>
+                <Attribute>
+                  <AttributeID>Network</AttributeID>
+                </Attribute>
+              </Attributes>
+            </Dimension>
+            <Dimension>
+              <ID>Radius</ID>
+              <Name>Radius</Name>
+              <DimensionID>Radius</DimensionID>
+              <Attributes>
+                <Attribute>
+                  <AttributeID>Radius</AttributeID>
+                </Attribute>
+              </Attributes>
+            </Dimension>
+            <Dimension>
+              <ID>Method</ID>
+              <Name>Method</Name>
+              <DimensionID>Method</DimensionID>
+              <Attributes>
+                <Attribute>
+                  <AttributeID>Method</AttributeID>
+                </Attribute>
+              </Attributes>
+            </Dimension>
+          </Dimensions>
+          <MeasureGroups>
+            <MeasureGroup>
+              <ID>Scenario comparison</ID>
+              <Name>Scenario comparison</Name>
+              <Measures>
+                <Measure>
+                  <ID>KnownPopulation</ID>
+                  <Name>KnownPopulation</Name>
+                  <DataType>Double</DataType>
+                  <Source>
+                    <DataType>Double</DataType>
+                    <NullProcessing>Preserve</NullProcessing>
+                    <Source xsi:type="ColumnBinding">
+                      <TableID>dbo_ScenarioComparison</TableID>
+                      <ColumnID>KnownPopulation</ColumnID>
+                    </Source>
+                  </Source>
+                </Measure>
+                <Measure>
+                  <ID>CoveredPopulation</ID>
+                  <Name>CoveredPopulation</Name>
+                  <DataType>Double</DataType>
+                  <Source>
+                    <DataType>Double</DataType>
+                    <NullProcessing>Preserve</NullProcessing>
+                    <Source xsi:type="ColumnBinding">
+                      <TableID>dbo_ScenarioComparison</TableID>
+                      <ColumnID>CoveredPopulation</ColumnID>
+                    </Source>
+                  </Source>
+                </Measure>
+                <Measure>
+                  <ID>AdditionalPopulation</ID>
+                  <Name>AdditionalPopulation</Name>
+                  <DataType>Double</DataType>
+                  <Source>
+                    <DataType>Double</DataType>
+                    <NullProcessing>Preserve</NullProcessing>
+                    <Source xsi:type="ColumnBinding">
+                      <TableID>dbo_ScenarioComparison</TableID>
+                      <ColumnID>AdditionalPopulation</ColumnID>
+                    </Source>
+                  </Source>
+                  <Visible>false</Visible>
+                </Measure>
+                <Measure>
+                  <ID>AfterCoveredPopulation</ID>
+                  <Name>AfterCoveredPopulation</Name>
+                  <DataType>Double</DataType>
+                  <Source>
+                    <DataType>Double</DataType>
+                    <NullProcessing>Preserve</NullProcessing>
+                    <Source xsi:type="ColumnBinding">
+                      <TableID>dbo_ScenarioComparison</TableID>
+                      <ColumnID>AfterCoveredPopulation</ColumnID>
+                    </Source>
+                  </Source>
+                  <Visible>false</Visible>
+                </Measure>
+              </Measures>
+              <StorageMode>Molap</StorageMode>
+              <ProcessingMode>Regular</ProcessingMode>
+              <Dimensions>
+                <Dimension xsi:type="RegularMeasureGroupDimension">
+                  <CubeDimensionID>Province</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Province</AttributeID>
+                      <KeyColumns>
+                        <KeyColumn>
+                          <DataType>WChar</DataType>
+                          <DataSize>12</DataSize>
+                          <Source xsi:type="ColumnBinding">
+                            <TableID>dbo_ScenarioComparison</TableID>
+                            <ColumnID>ProvinceCode</ColumnID>
+                          </Source>
+                        </KeyColumn>
+                      </KeyColumns>
+                      <Type>Granularity</Type>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+                <Dimension xsi:type="RegularMeasureGroupDimension">
+                  <CubeDimensionID>Network</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Network</AttributeID>
+                      <KeyColumns>
+                        <KeyColumn>
+                          <DataType>WChar</DataType>
+                          <DataSize>32</DataSize>
+                          <Source xsi:type="ColumnBinding">
+                            <TableID>dbo_ScenarioComparison</TableID>
+                            <ColumnID>Baseline</ColumnID>
+                          </Source>
+                        </KeyColumn>
+                      </KeyColumns>
+                      <Type>Granularity</Type>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+                <Dimension xsi:type="RegularMeasureGroupDimension">
+                  <CubeDimensionID>Radius</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Radius</AttributeID>
+                      <KeyColumns>
+                        <KeyColumn>
+                          <DataType>Integer</DataType>
+                          <Source xsi:type="ColumnBinding">
+                            <TableID>dbo_ScenarioComparison</TableID>
+                            <ColumnID>RadiusKm</ColumnID>
+                          </Source>
+                        </KeyColumn>
+                      </KeyColumns>
+                      <Type>Granularity</Type>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+                <Dimension xsi:type="RegularMeasureGroupDimension">
+                  <CubeDimensionID>Method</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Method</AttributeID>
+                      <KeyColumns>
+                        <KeyColumn>
+                          <DataType>WChar</DataType>
+                          <DataSize>8</DataSize>
+                          <Source xsi:type="ColumnBinding">
+                            <TableID>dbo_ScenarioComparison</TableID>
+                            <ColumnID>MethodCode</ColumnID>
+                          </Source>
+                        </KeyColumn>
+                      </KeyColumns>
+                      <Type>Granularity</Type>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+              </Dimensions>
+              <Partitions>
+                <Partition>
+                  <ID>Published</ID>
+                  <Name>Published</Name>
+                  <Source xsi:type="DsvTableBinding">
+                    <DataSourceViewID>Planning</DataSourceViewID>
+                    <TableID>dbo_ScenarioComparison</TableID>
+                  </Source>
+                  <StorageMode>Molap</StorageMode>
+                  <ProcessingMode>Regular</ProcessingMode>
+                </Partition>
+              </Partitions>
+            </MeasureGroup>
+          </MeasureGroups>
+          <Source>
+            <DataSourceViewID>Planning</DataSourceViewID>
+          </Source>
+          <MdxScripts>
+            <MdxScript>
+              <ID>Calculations</ID>
+              <Name>Calculations</Name>
+              <Commands>
+                <Command>
+                  <Text>CALCULATE;
+CREATE MEMBER CURRENTCUBE.[Measures].[OutsidePopulation] AS
+ [Measures].[KnownPopulation]-[Measures].[CoveredPopulation];
+CREATE MEMBER CURRENTCUBE.[Measures].[Gain] AS
+ IIF([Province].[Province].CurrentMember.Level.Ordinal=0 AND
+     NOT ([Method].[Method].CurrentMember IS [Method].[Method].&amp;[B0]),
+     NULL,[Measures].[AdditionalPopulation]);
+CREATE MEMBER CURRENTCUBE.[Measures].[AfterRate] AS
+ IIF(IsEmpty([Measures].[Gain]) OR CoalesceEmpty([Measures].[KnownPopulation],0)=0,
+     NULL,[Measures].[AfterCoveredPopulation]/[Measures].[KnownPopulation]), FORMAT_STRING='0.00%';</Text>
+                </Command>
+              </Commands>
+            </MdxScript>
+          </MdxScripts>
+        </Cube>
+      </Cubes>
+      <DataSources>
+        <DataSource xsi:type="RelationalDataSource">
+          <ID>CubeSource</ID>
+          <Name>CubeSource</Name>
+          <ConnectionString>Provider=MSOLEDBSQL19;Data Source=.\EVPLAN;Initial Catalog=EVPlanning_CubeSource;Integrated Security=SSPI;Trust Server Certificate=True;</ConnectionString>
+          <ImpersonationInfo>
+            <ImpersonationMode>ImpersonateServiceAccount</ImpersonationMode>
+          </ImpersonationInfo>
+          <Timeout>PT0S</Timeout>
+        </DataSource>
+      </DataSources>
+      <DataSourceViews>
+        <DataSourceView>
+          <ID>Planning</ID>
+          <Name>Planning</Name>
+          <DataSourceID>CubeSource</DataSourceID>
+          <Schema>
+            <xs:schema id="Planning" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop">
+              <xs:element name="Planning" msdata:IsDataSet="true" msdata:UseCurrentLocale="true">
+                <xs:complexType>
+                  <xs:choice minOccurs="0" maxOccurs="unbounded">
+                    <xs:element name="dbo_ScenarioComparison" msprop:DbSchemaName="dbo" msprop:DbTableName="ScenarioComparison">
+                      <xs:complexType>
+                        <xs:sequence>
+                          <xs:element name="ProvinceCode" type="xs:string" />
+                          <xs:element name="ProvinceName" type="xs:string" minOccurs="0" />
+                          <xs:element name="Baseline" type="xs:string" />
+                          <xs:element name="RadiusKm" type="xs:int" />
+                          <xs:element name="MethodCode" type="xs:string" />
+                          <xs:element name="KnownPopulation" type="xs:double" minOccurs="0" />
+                          <xs:element name="CoveredPopulation" type="xs:double" minOccurs="0" />
+                          <xs:element name="AdditionalPopulation" type="xs:double" minOccurs="0" />
+                          <xs:element name="AfterCoveredPopulation" type="xs:double" minOccurs="0" />
+                        </xs:sequence>
+                      </xs:complexType>
+                    </xs:element>
+                  </xs:choice>
+                </xs:complexType>
+                <xs:unique name="Constraint1" msdata:PrimaryKey="true">
+                  <xs:selector xpath=".//dbo_ScenarioComparison" />
+                  <xs:field xpath="ProvinceCode" />
+                  <xs:field xpath="Baseline" />
+                  <xs:field xpath="RadiusKm" />
+                  <xs:field xpath="MethodCode" />
+                </xs:unique>
+              </xs:element>
+            </xs:schema>
+            <Planning xmlns="" />
+          </Schema>
+        </DataSourceView>
+      </DataSourceViews>
+    </Database>
+  </ObjectDefinition>
+</Create>

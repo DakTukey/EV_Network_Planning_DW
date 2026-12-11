@@ -1,0 +1,107 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "42a52edae0587af34eb4",
+  "position": {
+    "x": 817,
+    "y": 165,
+    "z": 193,
+    "height": 285,
+    "width": 440,
+    "tabOrder": 193
+  },
+  "visual": {
+    "visualType": "map",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Ứng viên"
+                    }
+                  },
+                  "Property": "Ứng viên"
+                }
+              },
+              "queryRef": "Ứng viên.Ứng viên",
+              "nativeQueryRef": "Ứng viên",
+              "active": true
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Ứng viên"
+                        }
+                      },
+                      "Property": "Vĩ độ"
+                    }
+                  },
+                  "Function": 1
+                }
+              },
+              "queryRef": "Avg(Ứng viên.Vĩ độ)",
+              "nativeQueryRef": "Vĩ độ"
+            }
+          ]
+        },
+        "X": {
+          "projections": [
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Ứng viên"
+                        }
+                      },
+                      "Property": "Kinh độ"
+                    }
+                  },
+                  "Function": 1
+                }
+              },
+              "queryRef": "Avg(Ứng viên.Kinh độ)",
+              "nativeQueryRef": "Kinh độ"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Vị trí các ứng viên đang so sánh'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

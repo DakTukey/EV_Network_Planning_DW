@@ -1,0 +1,151 @@
+{
+  "checked": "2026-11-24 17:12:10",
+  "scope": "Read-only live SQL audit, frozen source set",
+  "metadata": {
+    "warehouse_tables": 21,
+    "staging_tables": 11,
+    "views": 4,
+    "invalid_fk": 0
+  },
+  "batches": {
+    "BatchId": 2,
+    "Status": "READY"
+  },
+  "runs": {
+    "Status": "PUBLISHED",
+    "n": 9
+  },
+  "sources": [
+    {
+      "SourceRole": "station",
+      "Vintage": "2026-07-20"
+    },
+    {
+      "SourceRole": "telemetry",
+      "Vintage": "2026-07-20"
+    },
+    {
+      "SourceRole": "population",
+      "Vintage": "WorldPop 2025"
+    },
+    {
+      "SourceRole": "admin",
+      "Vintage": "2026-07-20"
+    },
+    {
+      "SourceRole": "bridge",
+      "Vintage": "2026-07-20"
+    },
+    {
+      "SourceRole": "road",
+      "Vintage": "2026-07-20"
+    },
+    {
+      "SourceRole": "candidate",
+      "Vintage": "2026-07-20"
+    }
+  ],
+  "rowcounts": [
+    {
+      "name": "AnalysisRun",
+      "n": 9
+    },
+    {
+      "name": "BridgeCellCommune",
+      "n": 395276
+    },
+    {
+      "name": "DimCandidate",
+      "n": 2940
+    },
+    {
+      "name": "DimCell",
+      "n": 322326
+    },
+    {
+      "name": "DimCommune",
+      "n": 3321
+    },
+    {
+      "name": "DimDate",
+      "n": 9
+    },
+    {
+      "name": "DimHour",
+      "n": 24
+    },
+    {
+      "name": "DimMethod",
+      "n": 3
+    },
+    {
+      "name": "DimProvince",
+      "n": 34
+    },
+    {
+      "name": "DimRoadClass",
+      "n": 9
+    },
+    {
+      "name": "DimScenario",
+      "n": 9
+    },
+    {
+      "name": "DimStation",
+      "n": 19507
+    },
+    {
+      "name": "FactCandidateCellGain",
+      "n": 1498998
+    },
+    {
+      "name": "FactCellCoverage",
+      "n": 3557484
+    },
+    {
+      "name": "FactCellPopulation",
+      "n": 303319
+    },
+    {
+      "name": "FactCellRoad",
+      "n": 2295468
+    },
+    {
+      "name": "FactStationHour",
+      "n": 6633126
+    },
+    {
+      "name": "FactStationSnapshot",
+      "n": 19017
+    },
+    {
+      "name": "SourceSet",
+      "n": 1
+    },
+    {
+      "name": "SourceVersion",
+      "n": 7
+    },
+    {
+      "name": "TelemetryProfile",
+      "n": 3
+    }
+  ],
+  "bridge": {
+    "bad_cells": 0
+  },
+  "coverage": {
+    "invalid_population": 0
+  },
+  "methods": {
+    "ResultStatus": "OK",
+    "n": 918
+  },
+  "reject": {
+    "n": 0
+  },
+  "cube_source": {
+    "rows": 918,
+    "column_mismatches": 0
+  }
+}

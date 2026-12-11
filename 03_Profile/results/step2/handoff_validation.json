@@ -1,0 +1,12 @@
+{
+  "aoi_config_matches": true,
+  "telemetry_files_match": true,
+  "telemetry_rows_match": true,
+  "included_telemetry_rows_match": true,
+  "coverage_rows": true,
+  "candidate_rows": true,
+  "population_unknown_rows": true,
+  "unknown_population_preserved": true,
+  "known_population_sum": true,
+  "documentation_links_exist": true
+}

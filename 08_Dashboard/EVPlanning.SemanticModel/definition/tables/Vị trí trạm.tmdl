@@ -1,0 +1,47 @@
+table 'Vị trí trạm'
+	lineageTag: 44990da8-00e3-4900-82d5-07e10a6c79ff
+
+	column Tỉnh
+		dataType: string
+		lineageTag: ee781222-56e1-4d79-ac97-9bb91555d039
+		summarizeBy: none
+		sourceColumn: ProvinceName
+
+	column 'Mã trạm'
+		dataType: string
+		lineageTag: b85c3337-fbd5-483e-9491-e1a63bb5a27d
+		summarizeBy: none
+		sourceColumn: StationCode
+
+	column 'Tên trạm'
+		dataType: string
+		lineageTag: 8249c2d1-a9d4-4d9d-9ddb-46506f72cd22
+		summarizeBy: none
+		sourceColumn: StationName
+
+	column 'Vĩ độ'
+		dataType: double
+		lineageTag: 6d6a4fcf-1f70-49b6-af21-fb6f2a9abedf
+		dataCategory: Latitude
+		summarizeBy: none
+		sourceColumn: Lat
+
+	column 'Kinh độ'
+		dataType: double
+		lineageTag: 7627a1e9-72b8-423d-b7c4-79833870d23f
+		dataCategory: Longitude
+		summarizeBy: none
+		sourceColumn: Lng
+
+	column 'Trạng thái'
+		dataType: string
+		lineageTag: 7700280d-70f2-4b59-9840-46125f7d6453
+		summarizeBy: none
+		sourceColumn: OpStatus
+
+	partition 'Vị trí trạm' = m
+		mode: import
+		source = Odbc.Query("dsn=EVPlanningDW_Local", "SELECT COALESCE(p.ProvinceName,N'Chưa gán tỉnh') AS ProvinceName,f.StationCode,f.StationName,f.Lat,f.Lng,f.OpStatus#(lf)FROM dbo.FactStationSnapshot f JOIN dbo.SourceSet s ON s.SetKey=1 AND s.StationVersion=f.StationVersion#(lf)LEFT JOIN dbo.DimCommune a ON a.CommuneKey=f.CommuneKey LEFT JOIN dbo.DimProvince p ON p.ProvinceKey=a.ProvinceKey", [CommandTimeout=#duration(0,0,10,0)])
+
+	annotation PBI_ResultType = Table
+

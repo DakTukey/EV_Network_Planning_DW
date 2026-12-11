@@ -1,0 +1,116 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "22dd4e66384049b682f2",
+  "position": {
+    "x": 16,
+    "y": 448,
+    "width": 1248,
+    "height": 137,
+    "z": 509,
+    "tabOrder": 509
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "So sánh"
+                    }
+                  },
+                  "Property": "Tỉnh"
+                }
+              },
+              "queryRef": "So sánh.Tỉnh",
+              "nativeQueryRef": "Tỉnh"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "So sánh"
+                    }
+                  },
+                  "Property": "Dân số có dữ liệu"
+                }
+              },
+              "queryRef": "So sánh.Dân số có dữ liệu",
+              "nativeQueryRef": "Dân số có dữ liệu"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "So sánh"
+                    }
+                  },
+                  "Property": "Dân số trong 3 km"
+                }
+              },
+              "queryRef": "So sánh.Dân số trong 3 km",
+              "nativeQueryRef": "Dân số trong 3 km"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "So sánh"
+                    }
+                  },
+                  "Property": "Dân số ngoài 3 km"
+                }
+              },
+              "queryRef": "So sánh.Dân số ngoài 3 km",
+              "nativeQueryRef": "Dân số ngoài 3 km"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "So sánh"
+                    }
+                  },
+                  "Property": "Tỷ lệ trong 3 km"
+                }
+              },
+              "queryRef": "So sánh.Tỷ lệ trong 3 km",
+              "nativeQueryRef": "Tỷ lệ trong 3 km"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Dân số và tỷ lệ theo tỉnh · dòng Tổng tính trên dân số có dữ liệu'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

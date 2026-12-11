@@ -1,0 +1,23 @@
+{
+  "database": "EVPlanning_OLAP",
+  "cube": "Planning",
+  "dimensions": [
+    "Province",
+    "Network",
+    "Radius",
+    "Method"
+  ],
+  "measures": [
+    "KnownPopulation",
+    "CoveredPopulation",
+    "AdditionalPopulation",
+    "AfterCoveredPopulation"
+  ],
+  "partition": "Published",
+  "sql_grain_rows": 918,
+  "sql_known_3km": 101298121.426816,
+  "sql_covered_3km": 82807086.5599837,
+  "sql_an_giang_code": "91",
+  "ssas_deployed": false,
+  "mdx_executed": false
+}

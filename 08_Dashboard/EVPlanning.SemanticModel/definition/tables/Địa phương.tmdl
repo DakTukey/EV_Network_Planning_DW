@@ -1,0 +1,13 @@
+table 'Địa phương'
+	lineageTag: 4f1d34c7-4651-4886-98f9-75891cd9efce
+
+	column Tỉnh
+		dataType: string
+		lineageTag: 15b9d2ec-87d4-4cf6-8e35-76d8d00714c4
+		summarizeBy: none
+		sourceColumn: ProvinceName
+
+	partition 'Địa phương' = m
+		mode: import
+		source = Odbc.Query("dsn=EVPlanningDW_Local", "SELECT DISTINCT p.ProvinceName FROM dbo.DimProvince p JOIN dbo.SourceSet s ON s.AdminVersion=p.AdminVersion WHERE s.SetKey=1")
+

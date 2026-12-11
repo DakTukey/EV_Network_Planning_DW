@@ -1,0 +1,144 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "0be9d86032dd438cb9b6",
+  "position": {
+    "x": 310,
+    "y": 466,
+    "z": 776,
+    "height": 168,
+    "width": 945,
+    "tabOrder": 776
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Ứng viên"
+                    }
+                  },
+                  "Property": "Ứng viên"
+                }
+              },
+              "queryRef": "Ứng viên.Ứng viên",
+              "nativeQueryRef": "Ứng viên"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Ứng viên"
+                    }
+                  },
+                  "Property": "Dân số quanh điểm"
+                }
+              },
+              "queryRef": "Ứng viên.Dân số quanh điểm",
+              "nativeQueryRef": "Dân số quanh điểm"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Ứng viên"
+                    }
+                  },
+                  "Property": "Phủ thêm"
+                }
+              },
+              "queryRef": "Ứng viên.Phủ thêm",
+              "nativeQueryRef": "Phủ thêm"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Ứng viên"
+                    }
+                  },
+                  "Property": "Trùng vùng hiện có"
+                }
+              },
+              "queryRef": "Ứng viên.Trùng vùng hiện có",
+              "nativeQueryRef": "Trùng vùng hiện có"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Ứng viên"
+                    }
+                  },
+                  "Property": "Hạng B1"
+                }
+              },
+              "queryRef": "Ứng viên.Hạng B1",
+              "nativeQueryRef": "Hạng B1"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Ứng viên"
+                    }
+                  },
+                  "Property": "Hạng P"
+                }
+              },
+              "queryRef": "Ứng viên.Hạng P",
+              "nativeQueryRef": "Hạng P"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Ứng viên"
+                    }
+                  },
+                  "Property": "Ô thiếu dân số"
+                }
+              },
+              "queryRef": "Ứng viên.Ô thiếu dân số",
+              "nativeQueryRef": "Ô thiếu dân số"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Đối chiếu lợi ích, thứ hạng và số ô dân số thiếu'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

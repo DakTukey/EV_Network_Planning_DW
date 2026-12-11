@@ -1,0 +1,4 @@
+SELECT {[Measures].[KnownPopulation], [Measures].[CoveredPopulation], [Measures].[OutsidePopulation],
+ [Measures].[Gain], [Measures].[AfterRate]} ON COLUMNS
+FROM [Planning]
+WHERE ([Network].[Network].&[OPERATIONAL_CLEAN], [Radius].[Radius].&[3], [Method].[Method].&[B0])

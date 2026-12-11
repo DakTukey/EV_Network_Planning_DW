@@ -1,0 +1,120 @@
+{
+  "checked_at": "2026-11-16T08:05:05.077023+07:00",
+  "source_hashes_unchanged_since_prior_audit": true,
+  "aoi": {
+    "code": "48",
+    "name": "Thành phố Đà Nẵng",
+    "communes": 94,
+    "geometry_bounds": [
+      107.21041108033114,
+      14.952262884062067,
+      112.8987926232897,
+      17.120073095369783
+    ],
+    "effective_dates": [
+      "16/6/2025"
+    ],
+    "publication_dates": [
+      "13/07/2025"
+    ],
+    "communes_without_bridge": [
+      {
+        "maxa": "20333",
+        "tenxa": "Đặc khu Hoàng Sa"
+      }
+    ],
+    "known_population_cells": 8220,
+    "unknown_population_cells": 413,
+    "known_allocated_population": 2789980.6056756047,
+    "source_labelled_candidate_rows": 453,
+    "selected_candidates": 91,
+    "new_non_synthetic_outside_polygon": 0,
+    "car_stations_labelled_aoi_outside_polygon": 0
+  },
+  "raster": {
+    "crs": "EPSG:4326",
+    "width": 8791,
+    "height": 17977,
+    "nodata": -99999.0,
+    "transform": [
+      0.00083333333,
+      0.0,
+      102.14333220475999,
+      0.0,
+      -0.00083333333,
+      23.393333575760003,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "dtype": "float32"
+  },
+  "missing_population_classifications": {
+    "NODATA_ONLY": 413
+  },
+  "missing_population_positive_pixel_sum": 0.0,
+  "population_policy": "Never impute nodata as zero. Coverage denominator is known 2025 H3 population allocated by source w; unknown cells and communes with no bridge remain explicitly out of measured coverage scope.",
+  "station_counts": {
+    "canonical": 19507,
+    "old_source_supply": 19181,
+    "foundation_car": 19017,
+    "main_operational_clean": 15739,
+    "sensitivity_installed_clean": 18853,
+    "sensitivity_operational_with_suspect": 15854
+  },
+  "telemetry": {
+    "files": 19218,
+    "rows": 18630532,
+    "unmatched_canonical": 0,
+    "included_files": 18818,
+    "included_rows": 18038335,
+    "excluded_files": 400,
+    "first_local": "2026-07-13T20:51:56.935000+07:00",
+    "last_local": "2026-07-21T00:32:01.302000+07:00",
+    "duplicate_timestamps": 0,
+    "invalid_rows": 0,
+    "median_station_median_gap_seconds": 539.46,
+    "max_gap_seconds": 300970.827,
+    "gap_cap_sensitivity": {
+      "300": {
+        "car_seconds": 3253486525.4410014,
+        "covered_seconds": 2579383884.470011,
+        "average_cars_during_modelled_covered_time": 1.2613425031572991
+      },
+      "900": {
+        "car_seconds": 4439617419.985,
+        "covered_seconds": 4400921513.347007,
+        "average_cars_during_modelled_covered_time": 1.0087926827417024
+      },
+      "1800": {
+        "car_seconds": 4848466659.266973,
+        "covered_seconds": 5405014741.623013,
+        "average_cars_during_modelled_covered_time": 0.8970311629179905
+      }
+    }
+  },
+  "roads": {
+    "length_columns": [
+      "m_MOTORWAY",
+      "m_TRUNK",
+      "m_PRIMARY",
+      "m_SECONDARY",
+      "m_TERTIARY",
+      "m_LOCAL",
+      "m_SERVICE",
+      "m_TRACK",
+      "m_OTHER"
+    ],
+    "aoi_cells_missing_road_record": 2031,
+    "unit": "metres, source m_* classes; do not add bridge_m or lane_m_*"
+  },
+  "runtime": {
+    "python": "3.12.10",
+    "numpy": "2.5.4",
+    "pandas": "3.0.3",
+    "rasterio": "1.5.2",
+    "h3": "4.5.0",
+    "shapely": "2.2.0",
+    "zstandard": "0.25.0"
+  }
+}

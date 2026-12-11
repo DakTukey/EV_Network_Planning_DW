@@ -1,0 +1,125 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "24e24530494c4a746836",
+  "position": {
+    "x": 15,
+    "y": 145,
+    "z": 193,
+    "height": 465,
+    "width": 705,
+    "tabOrder": 193
+  },
+  "visual": {
+    "visualType": "map",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Ô bao phủ"
+                    }
+                  },
+                  "Property": "Ô H3"
+                }
+              },
+              "queryRef": "Ô bao phủ.Ô H3",
+              "nativeQueryRef": "Ô H3",
+              "active": true
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Ô bao phủ"
+                        }
+                      },
+                      "Property": "Vĩ độ"
+                    }
+                  },
+                  "Function": 1
+                }
+              },
+              "queryRef": "Avg(Ô bao phủ.Vĩ độ)",
+              "nativeQueryRef": "Vĩ độ"
+            }
+          ]
+        },
+        "X": {
+          "projections": [
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Ô bao phủ"
+                        }
+                      },
+                      "Property": "Kinh độ"
+                    }
+                  },
+                  "Function": 1
+                }
+              },
+              "queryRef": "Avg(Ô bao phủ.Kinh độ)",
+              "nativeQueryRef": "Kinh độ"
+            }
+          ]
+        },
+        "Series": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Ô bao phủ"
+                    }
+                  },
+                  "Property": "Bao phủ"
+                }
+              },
+              "queryRef": "Ô bao phủ.Bao phủ",
+              "nativeQueryRef": "Bao phủ"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Tâm ô theo trạng thái bao phủ · trạm hoạt động đã lọc, 3 km'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

@@ -1,0 +1,15 @@
+[Stations]=19017 | [Samples]=18038335 | [Mean]=1.0087926827417 | [Dates]=9 | [Hours]=24 | [AmbiguousComparisonBlank]=True | [AmbiguousRoadBlank]=True | [AmbiguousCandidateBlank]=True
+[Radius]=1 | [Method]=B0 | [Candidate]= | [Known]=3113007.65119132 | [Covered]=1036502.78424066 | [Gain]=0 | [Rate]=0.332958636913082
+[Radius]=1 | [Method]=B1 | [Candidate]=cand-vietnam-11375 | [Known]=3113007.65119132 | [Covered]=1036502.78424066 | [Gain]=0 | [Rate]=0.332958636913082
+[Radius]=1 | [Method]=P | [Candidate]=cand-vietnam-11282 | [Known]=3113007.65119132 | [Covered]=1036502.78424066 | [Gain]=11647.5604855716 | [Rate]=0.336700214766613
+[Radius]=3 | [Method]=B0 | [Candidate]= | [Known]=3113007.65119132 | [Covered]=1959285.19658526 | [Gain]=0 | [Rate]=0.629386566343791
+[Radius]=3 | [Method]=B1 | [Candidate]=cand-vietnam-11356 | [Known]=3113007.65119132 | [Covered]=1959285.19658526 | [Gain]=0 | [Rate]=0.629386566343791
+[Radius]=3 | [Method]=P | [Candidate]=cand-vietnam-09763 | [Known]=3113007.65119132 | [Covered]=1959285.19658526 | [Gain]=24345.339371655 | [Rate]=0.637207086592862
+[Radius]=5 | [Method]=B0 | [Candidate]= | [Known]=3113007.65119132 | [Covered]=2517104.92134682 | [Gain]=0 | [Rate]=0.808576528998746
+[Radius]=5 | [Method]=B1 | [Candidate]=cand-vietnam-10492 | [Known]=3113007.65119132 | [Covered]=2517104.92134682 | [Gain]=0 | [Rate]=0.808576528998746
+[Radius]=5 | [Method]=P | [Candidate]=cand-vietnam-11332 | [Known]=3113007.65119132 | [Covered]=2517104.92134682 | [Gain]=28275.6051789448 | [Rate]=0.817659579330512
+[CandidateReachableMismatch]= | [AfterRateMismatch]=
+[CommuneProvinceMismatch]=0
+[AnGiangRoadKm]=7492.05296203035 | [AnGiangMissingRoadCells]=3062 | [AnGiangUnknownCellCommuneRows]=123
+[CandidateReachableMismatch]=0 | [AfterRateMismatch]=0
+[WrongRankChoices]=0

@@ -1,0 +1,137 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "1721111e634d4021aba7",
+  "position": {
+    "x": 815,
+    "y": 175,
+    "z": 990,
+    "height": 445,
+    "width": 439,
+    "tabOrder": 990
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Vị trí trạm"
+                    }
+                  },
+                  "Property": "Mã trạm"
+                }
+              },
+              "queryRef": "Vị trí trạm.Mã trạm",
+              "nativeQueryRef": "Mã trạm",
+              "active": true
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Vị trí trạm"
+                    }
+                  },
+                  "Property": "Tên trạm"
+                }
+              },
+              "queryRef": "Vị trí trạm.Tên trạm",
+              "nativeQueryRef": "Tên trạm",
+              "active": true
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Vị trí trạm"
+                    }
+                  },
+                  "Property": "Trạng thái"
+                }
+              },
+              "queryRef": "Vị trí trạm.Trạng thái",
+              "nativeQueryRef": "Trạng thái",
+              "active": true
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Đối chiếu trạm được chọn'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "baaee8f6f66191930537",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Vị trí trạm"
+              }
+            },
+            "Property": "Mã trạm"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "1fcd3569b715f93d33a1",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Vị trí trạm"
+              }
+            },
+            "Property": "Tên trạm"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "56530b86ee41d1e103d4",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Vị trí trạm"
+              }
+            },
+            "Property": "Trạng thái"
+          }
+        },
+        "type": "Categorical"
+      }
+    ]
+  }
+}

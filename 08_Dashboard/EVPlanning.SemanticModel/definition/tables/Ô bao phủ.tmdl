@@ -1,0 +1,63 @@
+table 'Ô bao phủ'
+	lineageTag: 8db91e53-2b16-46c5-abed-955f9d263b5f
+
+	column Tỉnh
+		dataType: string
+		lineageTag: fe847c80-b1ff-4810-add8-a6c9285607bd
+		summarizeBy: none
+		sourceColumn: ProvinceName
+
+	column Xã
+		dataType: string
+		lineageTag: c68e5fa5-5f32-4efc-8fda-c1dfd5d5074a
+		summarizeBy: none
+		sourceColumn: CommuneLabel
+
+	column 'Ô H3'
+		dataType: string
+		lineageTag: 0676f66d-ecd8-4605-b5e4-6d0243cba243
+		summarizeBy: none
+		sourceColumn: H3
+
+	column 'Bao phủ'
+		dataType: string
+		lineageTag: cf25923b-26fb-4a9d-ba79-9435244de4c9
+		summarizeBy: none
+		sourceColumn: Coverage
+
+	column 'Dữ liệu dân số'
+		dataType: string
+		lineageTag: 2e93c658-051d-4924-b9f8-fb6bcc2db20d
+		summarizeBy: none
+		sourceColumn: PopStatus
+
+	column 'Dân số phân bổ'
+		dataType: double
+		lineageTag: 2446e5cc-8224-4509-8531-c9be8ac8e090
+		summarizeBy: none
+		sourceColumn: Pop
+
+	column 'Km đường trong ô thiếu phủ'
+		dataType: double
+		lineageTag: f02fa0ec-1624-43e2-81d6-4aae385703af
+		summarizeBy: none
+		sourceColumn: RoadKm
+
+	column 'Vĩ độ'
+		dataType: double
+		lineageTag: 94a75ea7-b585-4003-8a4f-8b3e54e11a70
+		dataCategory: Latitude
+		summarizeBy: none
+		sourceColumn: Lat
+
+	column 'Kinh độ'
+		dataType: double
+		lineageTag: e2608f35-67e7-41e6-ba44-520d7a7e99c9
+		dataCategory: Longitude
+		summarizeBy: none
+		sourceColumn: Lng
+
+	partition 'Ô bao phủ' = m
+		mode: import
+		source = Odbc.Query("dsn=EVPlanningDW_Local", "WITH road AS (SELECT f.CellKey,SUM(f.LengthM)/1000.0 AS Km FROM dbo.FactCellRoad f JOIN dbo.SourceSet s ON s.SetKey=1 AND s.RoadVersion=f.RoadVersion GROUP BY f.CellKey)#(lf)SELECT p.ProvinceName,CONCAT(a.CommuneName,' (',a.CommuneCode,')') AS CommuneLabel,d.H3,d.CenterLat AS Lat,d.CenterLng AS Lng,c.PopulationAllocated AS Pop,CASE WHEN c.IsCovered=1 THEN N'Trong 3 km' ELSE N'Ngoài 3 km' END AS Coverage, CASE WHEN c.PopulationAllocated IS NULL THEN N'Chưa biết' ELSE N'Có dữ liệu' END AS PopStatus,CASE WHEN c.IsCovered=0 AND c.PopulationAllocated IS NOT NULL THEN road.Km END AS RoadKm#(lf)FROM dbo.FactCellCoverage c JOIN dbo.AnalysisRun r ON r.RunKey=c.RunKey AND r.SetKey=1 AND r.Status='PUBLISHED' AND r.RuleHash=0x2bea5f0dd149545ea9c8131363485c6903469f9ac1bac4a2506f8af7a39d49fa JOIN dbo.DimScenario z ON z.ScenarioKey=r.ScenarioKey AND z.Baseline='OPERATIONAL_CLEAN' AND z.RadiusKm=3 JOIN dbo.DimCommune a ON a.CommuneKey=c.CommuneKey JOIN dbo.DimProvince p ON p.ProvinceKey=a.ProvinceKey JOIN dbo.DimCell d ON d.CellKey=c.CellKey LEFT JOIN road ON road.CellKey=c.CellKey OPTION (MAXDOP 1, MAX_GRANT_PERCENT=0.5)", [CommandTimeout=#duration(0,0,10,0)])
+

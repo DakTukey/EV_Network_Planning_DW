@@ -1,0 +1,40 @@
+{
+  "checked_at": "2026-11-17T05:28:01.618484+07:00",
+  "decision_date": "2026-11-17",
+  "source_hashes_unchanged": true,
+  "province_count": 34,
+  "known_population_cells": 303085,
+  "known_allocated_population": 101298121.42681645,
+  "missing_population_cells": 11523,
+  "missing_raster_classes": {
+    "NODATA_ONLY": 11504,
+    "ZERO_WITH_NODATA": 12,
+    "OUTSIDE_RASTER": 7
+  },
+  "missing_valid_pixel_population_sum": 0.0,
+  "raster_known_sample_cells": 101,
+  "raster_known_sample_max_difference": 0.0,
+  "candidate_resolution_counts": {
+    "CONFIRMED": 2931,
+    "EXCLUDED_NO_POLYGON": 5,
+    "RELABELLED_UNIQUE_POLYGON": 4
+  },
+  "selected_candidates": 2935,
+  "station_counts": {
+    "OPERATIONAL_CLEAN": 15739,
+    "INSTALLED_CLEAN": 18853,
+    "OPERATIONAL_WITH_SUSPECT": 15854
+  },
+  "coverage_rows": 306,
+  "candidate_gain_rows": 26415,
+  "method_comparison_rows": 918,
+  "province_population_sum_matches_national": true,
+  "national_coverage_sum_checks_passed": true,
+  "radius_monotonicity_passed": true,
+  "baseline_superset_monotonicity_passed": true,
+  "indexed_radius_checks": 909,
+  "danang_prior_rows_compared": 819,
+  "danang_max_gain_difference": 9.094947017729282e-13,
+  "telemetry_evidence_reused": "results/step2/decision_checks.json + telemetry_station_profile.csv; input archive and canonical hashes unchanged; 900-second rule unchanged",
+  "runtime_seconds": 588.3650941000087
+}

@@ -1,0 +1,158 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "eacd8d8576f44b5bb135",
+  "position": {
+    "x": 650,
+    "y": 170,
+    "z": 820,
+    "height": 315,
+    "width": 608,
+    "tabOrder": 820
+  },
+  "visual": {
+    "visualType": "lineChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Hoạt động"
+                    }
+                  },
+                  "Property": "Ngày"
+                }
+              },
+              "queryRef": "Hoạt động.Ngày",
+              "nativeQueryRef": "Ngày",
+              "active": true
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Hoạt động"
+                    }
+                  },
+                  "Property": "Xe đang sạc bình quân"
+                }
+              },
+              "queryRef": "Hoạt động.Xe đang sạc bình quân",
+              "nativeQueryRef": "Xe đang sạc bình quân"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "Hoạt động"
+                  }
+                },
+                "Property": "Ngày"
+              }
+            },
+            "direction": "Ascending"
+          }
+        ]
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Xe đang sạc bình quân tại một trạm theo ngày'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "6a2caf78dc8cf359a978",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "So sánh"
+              }
+            },
+            "Property": "Tỉnh"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "User"
+      },
+      {
+        "name": "86e93d12a0a2fa99f819",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "So sánh"
+              }
+            },
+            "Property": "Dân số ngoài bán kính"
+          }
+        },
+        "type": "Advanced",
+        "howCreated": "User"
+      },
+      {
+        "name": "6302866d4adff159e7ff",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Hoạt động"
+              }
+            },
+            "Property": "Ngày"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "06e8ce97c1242133bb91",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Hoạt động"
+              }
+            },
+            "Property": "Xe đang sạc bình quân"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
+  }
+}

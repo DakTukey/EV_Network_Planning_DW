@@ -1,0 +1,17 @@
+{
+  "300": {
+    "car_seconds": 3253486525.4410014,
+    "covered_seconds": 2579383884.470011,
+    "average_cars_during_modelled_covered_time": 1.2613425031572991
+  },
+  "900": {
+    "car_seconds": 4439617419.985,
+    "covered_seconds": 4400921513.347007,
+    "average_cars_during_modelled_covered_time": 1.0087926827417024
+  },
+  "1800": {
+    "car_seconds": 4848466659.266973,
+    "covered_seconds": 5405014741.623013,
+    "average_cars_during_modelled_covered_time": 0.8970311629179905
+  }
+}

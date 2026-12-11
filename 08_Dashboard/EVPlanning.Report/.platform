@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "EVPlanning"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "d24b9ee7-d6dd-4696-a98f-19791b2b7b25"
+  }
+}

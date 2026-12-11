@@ -1,0 +1,128 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "ed815f4918064a9ca408",
+  "position": {
+    "x": 18,
+    "y": 180,
+    "width": 604,
+    "height": 306,
+    "z": 198,
+    "tabOrder": 198
+  },
+  "visual": {
+    "visualType": "clusteredColumnChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "So sánh"
+                    }
+                  },
+                  "Property": "Mã phương án"
+                }
+              },
+              "queryRef": "So sánh.Mã phương án",
+              "nativeQueryRef": "Mã phương án",
+              "active": true
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "So sánh"
+                    }
+                  },
+                  "Property": "Tăng thêm theo phương án"
+                }
+              },
+              "queryRef": "So sánh.Tăng thêm theo phương án",
+              "nativeQueryRef": "Tăng thêm theo phương án"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "So sánh"
+                  }
+                },
+                "Property": "Mã phương án"
+              }
+            },
+            "direction": "Ascending"
+          }
+        ]
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Dân số được bao phủ thêm theo phương án'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "6a2caf78dc8cf359a978",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "So sánh"
+              }
+            },
+            "Property": "Tỉnh"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "86e93d12a0a2fa99f819",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "So sánh"
+              }
+            },
+            "Property": "Dân số ngoài bán kính"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
+  }
+}

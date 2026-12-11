@@ -1,0 +1,111 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "1b64d13c460b56422b21",
+  "position": {
+    "x": 16,
+    "y": 10,
+    "width": 621,
+    "height": 425,
+    "z": 26,
+    "tabOrder": 26
+  },
+  "visual": {
+    "visualType": "clusteredBarChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "So sánh"
+                    }
+                  },
+                  "Property": "Tỉnh"
+                }
+              },
+              "queryRef": "So sánh.Tỉnh",
+              "nativeQueryRef": "Tỉnh",
+              "active": true
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "So sánh"
+                    }
+                  },
+                  "Property": "Dân số ngoài bán kính"
+                }
+              },
+              "queryRef": "So sánh.Dân số ngoài bán kính",
+              "nativeQueryRef": "Dân số ngoài bán kính"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Dân số ngoài bán kính 3 km của tập trạm hoạt động đã lọc'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "6a2caf78dc8cf359a978",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "So sánh"
+              }
+            },
+            "Property": "Tỉnh"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "86e93d12a0a2fa99f819",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "So sánh"
+              }
+            },
+            "Property": "Dân số ngoài bán kính"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
+  }
+}

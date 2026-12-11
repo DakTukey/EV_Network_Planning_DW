@@ -1,0 +1,102 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "a51e37809cff3610cea8",
+  "position": {
+    "x": 16,
+    "y": 591,
+    "width": 1248,
+    "height": 63,
+    "z": 509,
+    "tabOrder": 509
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "So sánh"
+                    }
+                  },
+                  "Property": "Dân số có dữ liệu"
+                }
+              },
+              "queryRef": "So sánh.Dân số có dữ liệu",
+              "nativeQueryRef": "Dân số có dữ liệu"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "So sánh"
+                    }
+                  },
+                  "Property": "Dân số trong 3 km"
+                }
+              },
+              "queryRef": "So sánh.Dân số trong 3 km",
+              "nativeQueryRef": "Dân số trong 3 km"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "So sánh"
+                    }
+                  },
+                  "Property": "Dân số ngoài 3 km"
+                }
+              },
+              "queryRef": "So sánh.Dân số ngoài 3 km",
+              "nativeQueryRef": "Dân số ngoài 3 km"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "So sánh"
+                    }
+                  },
+                  "Property": "Tỷ lệ trong 3 km"
+                }
+              },
+              "queryRef": "So sánh.Tỷ lệ trong 3 km",
+              "nativeQueryRef": "Tỷ lệ trong 3 km"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Toàn quốc khi chưa chọn tỉnh · trạm hoạt động đã lọc'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

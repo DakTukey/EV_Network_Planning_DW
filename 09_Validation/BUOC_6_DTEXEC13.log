@@ -1,0 +1,24 @@
+Microsoft (R) SQL Server Execute Package Utility
+Version 13.0.6300.2 for 64-bit
+Copyright (C) 2016 Microsoft. All rights reserved.
+
+Started:  4:45:16 PM
+Info: 2026-11-23 16:45:16.85
+   Code: 0x4004300A
+   Source: Count population cells outside commune allocation SSIS.Pipeline
+   Description: Validation phase is beginning.
+End Info
+Error: 2026-11-23 16:45:17.17
+   Code: 0xC000F427
+   Source: 01 Verify population sample 
+   Description: To run a SSIS package outside of SQL Server Data Tools you must install Standard Edition (64-bit) of Integration Services or higher.
+End Error
+Warning: 2026-11-23 16:45:17.17
+   Code: 0x80019002
+   Source: Load_EVPlanning 
+   Description: SSIS Warning Code DTS_W_MAXIMUMERRORCOUNTREACHED.  The Execution method succeeded, but the number of errors raised (2) reached the maximum allowed (1); resulting in failure. This occurs when the number of errors reaches the number specified in MaximumErrorCount. Change the MaximumErrorCount or fix the errors.
+End Warning
+DTExec: The package execution returned DTSER_FAILURE (1).
+Started:  4:45:16 PM
+Finished: 4:45:17 PM
+Elapsed:  0.5 seconds

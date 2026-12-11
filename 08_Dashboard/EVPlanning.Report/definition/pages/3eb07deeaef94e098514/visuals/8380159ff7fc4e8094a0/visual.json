@@ -1,0 +1,116 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "8380159ff7fc4e8094a0",
+  "position": {
+    "x": 410,
+    "y": 8,
+    "z": 418,
+    "height": 148,
+    "width": 375,
+    "tabOrder": 418
+  },
+  "visual": {
+    "visualType": "slicer",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Hoạt động"
+                    }
+                  },
+                  "Property": "Ngày"
+                }
+              },
+              "queryRef": "Hoạt động.Ngày",
+              "nativeQueryRef": "Ngày",
+              "active": true
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "general": [
+        {
+          "properties": {}
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Lọc theo ngày quan sát (UTC+7)'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "6a2caf78dc8cf359a978",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "So sánh"
+              }
+            },
+            "Property": "Tỉnh"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "User"
+      },
+      {
+        "name": "86e93d12a0a2fa99f819",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "So sánh"
+              }
+            },
+            "Property": "Dân số ngoài bán kính"
+          }
+        },
+        "type": "Advanced",
+        "howCreated": "User"
+      },
+      {
+        "name": "c1a4e793cb31095b69a4",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Hoạt động"
+              }
+            },
+            "Property": "Ngày"
+          }
+        },
+        "type": "Categorical"
+      }
+    ]
+  }
+}

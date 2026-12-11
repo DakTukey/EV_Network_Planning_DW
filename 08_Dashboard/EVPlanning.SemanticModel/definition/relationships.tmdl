@@ -1,0 +1,8 @@
+relationship 4710725f-f421-4b9f-876a-2f5fce1209d4
+	fromColumn: 'Đường vùng thiếu phủ'.Tỉnh
+	toColumn: 'Địa phương'.Tỉnh
+
+relationship 726fddd3-decb-410e-a31a-aa41edcab29e
+	fromColumn: 'Bao phủ xã'.Tỉnh
+	toColumn: 'Địa phương'.Tỉnh
+

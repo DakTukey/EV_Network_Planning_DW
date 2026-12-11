@@ -1,0 +1,95 @@
+table 'Ứng viên'
+	lineageTag: 1dc3769d-c251-493c-ad02-ccd0320b4908
+
+	measure 'Phủ thêm' = IF(COUNTROWS('Ứng viên')=1,MAX('Ứng viên'[Dân số tăng thêm]))
+		formatString: #,0
+		lineageTag: 6a09d8f1-cd20-456d-9add-f9ca515d9bd2
+
+	measure 'Trùng vùng hiện có' = IF(COUNTROWS('Ứng viên')=1,MAX('Ứng viên'[Dân số trùng]))
+		formatString: #,0
+		lineageTag: fba54799-b912-447f-bb1b-a0e6fb766016
+
+	measure 'Thứ hạng theo tăng thêm' = IF(COUNTROWS('Ứng viên')=1,MAX('Ứng viên'[Hạng P]))
+		formatString: 0
+		lineageTag: b4a9705e-337e-4ad6-8619-99c80f2c57de
+
+	column Tỉnh
+		dataType: string
+		lineageTag: 5bbef61c-b613-4ee0-ada4-a7d5b94f1dac
+		summarizeBy: none
+		sourceColumn: ProvinceName
+
+	column 'Ứng viên'
+		dataType: string
+		lineageTag: 35f21169-89de-45fe-9bb2-aa9634e16be0
+		summarizeBy: none
+		sourceColumn: CandidateId
+
+	column 'Tập trạm'
+		dataType: string
+		lineageTag: 77e7f6f0-e879-40f1-be52-8f302cbdd60a
+		summarizeBy: none
+		sourceColumn: Baseline
+
+	column 'Bán kính'
+		dataType: int64
+		lineageTag: 5c41ed2c-5525-40ca-b37a-d1d9c8d75fd0
+		summarizeBy: none
+		sourceColumn: RadiusKm
+
+	column 'Dân số quanh điểm'
+		dataType: double
+		lineageTag: 18420cc7-7a7e-478f-af36-b32596ea1986
+		summarizeBy: none
+		sourceColumn: ReachablePopulation
+
+	column 'Dân số tăng thêm'
+		dataType: double
+		lineageTag: 59a9f9ba-1c04-4e60-af93-adb1d2f552ef
+		summarizeBy: none
+		sourceColumn: AdditionalPopulation
+
+	column 'Dân số trùng'
+		dataType: double
+		lineageTag: e02b68f8-fd5d-4864-bf24-3270cfa5b8bb
+		summarizeBy: none
+		sourceColumn: OverlapPopulation
+
+	column 'Ô thiếu dân số'
+		dataType: int64
+		lineageTag: 5ce7e311-9068-4360-918f-75db69c68732
+		summarizeBy: none
+		sourceColumn: MissingCells
+
+	column 'Hạng B1'
+		dataType: int64
+		lineageTag: 67351790-704a-4dfa-bac6-4c96caad3205
+		summarizeBy: none
+		sourceColumn: RankB1
+
+	column 'Hạng P'
+		dataType: int64
+		lineageTag: c1d844a6-d4ad-4d25-aa6a-e983dcde426d
+		summarizeBy: none
+		sourceColumn: RankP
+
+	column 'Vĩ độ'
+		dataType: double
+		lineageTag: 94a75ea7-b585-4003-8a4f-8b3e54e11a70
+		dataCategory: Latitude
+		summarizeBy: none
+		sourceColumn: Lat
+
+	column 'Kinh độ'
+		dataType: double
+		lineageTag: e2608f35-67e7-41e6-ba44-520d7a7e99c9
+		dataCategory: Longitude
+		summarizeBy: none
+		sourceColumn: Lng
+
+	partition 'Ứng viên' = m
+		mode: import
+		source = Odbc.Query("dsn=EVPlanningDW_Local", "SELECT p.ProvinceName,v.CandidateId,d.Lat,d.Lng,z.Baseline,z.RadiusKm,v.ReachablePopulation,#(lf)v.AdditionalPopulation,v.OverlapPopulation,v.MissingCells,#(lf)ROW_NUMBER() OVER(PARTITION BY v.RunKey,v.ProvinceKey ORDER BY v.ReachablePopulation DESC,v.CandidateId) AS RankB1,#(lf)ROW_NUMBER() OVER(PARTITION BY v.RunKey,v.ProvinceKey ORDER BY v.AdditionalPopulation DESC,v.CandidateId) AS RankP#(lf)FROM dbo.vCandidateSummary v JOIN dbo.DimProvince p ON p.ProvinceKey=v.ProvinceKey#(lf)JOIN dbo.DimCandidate d ON d.CandidateKey=v.CandidateKey#(lf)JOIN dbo.AnalysisRun r ON r.RunKey=v.RunKey AND r.SetKey=1 AND r.Status='PUBLISHED' AND r.RuleHash=0x2bea5f0dd149545ea9c8131363485c6903469f9ac1bac4a2506f8af7a39d49fa#(lf)JOIN dbo.DimScenario z ON z.ScenarioKey=r.ScenarioKey#(lf)OPTION (MAXDOP 1, MAX_GRANT_PERCENT=0.5)", [CommandTimeout=#duration(0,0,10,0)])
+
+	annotation PBI_ResultType = Table
+

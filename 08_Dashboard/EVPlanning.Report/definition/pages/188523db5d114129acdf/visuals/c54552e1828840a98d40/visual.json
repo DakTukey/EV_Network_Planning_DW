@@ -1,0 +1,38 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "c54552e1828840a98d40",
+  "position": {
+    "x": 18,
+    "y": 650,
+    "width": 1237,
+    "height": 53,
+    "z": 9000,
+    "tabOrder": 9000
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Chọn một hoặc nhiều ứng viên để so riêng từng vị trí. Mỗi phương án thêm một trạm. Dân số là phần có dữ liệu trong tỉnh; chưa đánh giá lợi nhuận, mặt bằng hay cấp điện.",
+                    "textStyle": {
+                      "fontSize": "10pt",
+                      "fontFamily": "Segoe UI",
+                      "color": "#414141"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

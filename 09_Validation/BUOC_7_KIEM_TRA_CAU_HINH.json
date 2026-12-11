@@ -1,0 +1,56 @@
+[
+  {
+    "page": "Bao phủ ở bán kính 3 km",
+    "visuals": 5,
+    "fieldBindings": 13,
+    "errors": []
+  },
+  {
+    "page": "So sánh B0, B1 và P",
+    "visuals": 6,
+    "fieldBindings": 13,
+    "errors": []
+  },
+  {
+    "page": "Hiện trạng trạm",
+    "visuals": 4,
+    "fieldBindings": 6,
+    "errors": []
+  },
+  {
+    "page": "Hoạt động sạc",
+    "visuals": 7,
+    "fieldBindings": 13,
+    "errors": []
+  },
+  {
+    "page": "Đường và vùng thiếu phủ",
+    "visuals": 5,
+    "fieldBindings": 9,
+    "errors": []
+  },
+  {
+    "page": "So sánh các vị trí",
+    "visuals": 8,
+    "fieldBindings": 17,
+    "errors": []
+  },
+  {
+    "page": "Độ nhạy bán kính",
+    "visuals": 4,
+    "fieldBindings": 7,
+    "errors": []
+  },
+  {
+    "page": "Vị trí trạm trên bản đồ",
+    "visuals": 5,
+    "fieldBindings": 9,
+    "errors": []
+  },
+  {
+    "page": "Bản đồ bao phủ và đường",
+    "visuals": 7,
+    "fieldBindings": 14,
+    "errors": []
+  }
+]

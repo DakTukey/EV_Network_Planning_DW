@@ -1,0 +1,93 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "ebff1baa7a4440ba92d3",
+  "position": {
+    "x": 310,
+    "y": 165,
+    "z": 475,
+    "height": 285,
+    "width": 495,
+    "tabOrder": 475
+  },
+  "visual": {
+    "visualType": "clusteredBarChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Ứng viên"
+                    }
+                  },
+                  "Property": "Ứng viên"
+                }
+              },
+              "queryRef": "Ứng viên.Ứng viên",
+              "nativeQueryRef": "Ứng viên",
+              "active": true
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Ứng viên"
+                    }
+                  },
+                  "Property": "Phủ thêm"
+                }
+              },
+              "queryRef": "Ứng viên.Phủ thêm",
+              "nativeQueryRef": "Phủ thêm"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Ứng viên"
+                    }
+                  },
+                  "Property": "Trùng vùng hiện có"
+                }
+              },
+              "queryRef": "Ứng viên.Trùng vùng hiện có",
+              "nativeQueryRef": "Trùng vùng hiện có"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Phần dân số tăng thêm và phần đã được mạng hiện tại bao phủ'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

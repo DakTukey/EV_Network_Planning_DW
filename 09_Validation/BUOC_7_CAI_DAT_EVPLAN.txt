@@ -1,0 +1,12 @@
+Overall summary:
+  Final result:                  Passed
+  Exit code (Decimal):           0
+  Start time:                    2026-11-24 15:06:08
+  End time:                      2026-11-24 15:17:53
+  Requested action:              Install
+
+Machine Properties:
+  Machine name:                  LAPTOP-QS3IABKC
+  Machine processor count:       12
+  OS version:                    Microsoft Windows 11 Home Single Language (10.0.26300)
+  OS service pack:               

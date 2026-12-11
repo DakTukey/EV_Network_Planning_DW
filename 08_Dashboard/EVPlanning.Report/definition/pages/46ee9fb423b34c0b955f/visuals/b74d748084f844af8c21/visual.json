@@ -1,0 +1,153 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "b74d748084f844af8c21",
+  "position": {
+    "x": 18,
+    "y": 175,
+    "z": 193,
+    "height": 445,
+    "width": 775,
+    "tabOrder": 193
+  },
+  "visual": {
+    "visualType": "map",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Vị trí trạm"
+                    }
+                  },
+                  "Property": "Mã trạm"
+                }
+              },
+              "queryRef": "Vị trí trạm.Mã trạm",
+              "nativeQueryRef": "Mã trạm",
+              "active": true
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Vị trí trạm"
+                        }
+                      },
+                      "Property": "Vĩ độ"
+                    }
+                  },
+                  "Function": 1
+                }
+              },
+              "queryRef": "Avg(Vị trí trạm.Vĩ độ)",
+              "nativeQueryRef": "Vĩ độ"
+            }
+          ]
+        },
+        "X": {
+          "projections": [
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Vị trí trạm"
+                        }
+                      },
+                      "Property": "Kinh độ"
+                    }
+                  },
+                  "Function": 1
+                }
+              },
+              "queryRef": "Avg(Vị trí trạm.Kinh độ)",
+              "nativeQueryRef": "Kinh độ"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Tọa độ trạm trong snapshot nguồn'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "5075c27ce49ac96ac89e",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Vị trí trạm"
+              }
+            },
+            "Property": "Mã trạm"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "3c0d875cdf0f70169adc",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Vị trí trạm"
+              }
+            },
+            "Property": "Vĩ độ"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "5e2c337780970fda9b99",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Vị trí trạm"
+              }
+            },
+            "Property": "Kinh độ"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
+  }
+}

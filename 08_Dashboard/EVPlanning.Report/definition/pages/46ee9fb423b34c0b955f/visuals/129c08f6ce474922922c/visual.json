@@ -1,0 +1,76 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "129c08f6ce474922922c",
+  "position": {
+    "x": 375,
+    "y": 8,
+    "z": 383,
+    "height": 150,
+    "width": 879,
+    "tabOrder": 383
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Nguồn sử dụng"
+                    }
+                  },
+                  "Property": "Vai trò"
+                }
+              },
+              "queryRef": "Nguồn sử dụng.Vai trò",
+              "nativeQueryRef": "Vai trò",
+              "active": true
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Nguồn sử dụng"
+                    }
+                  },
+                  "Property": "Niên đại"
+                }
+              },
+              "queryRef": "Nguồn sử dụng.Niên đại",
+              "nativeQueryRef": "Niên đại",
+              "active": true
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Niên đại theo vai trò nguồn'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

@@ -1,0 +1,119 @@
+table 'So sánh'
+	lineageTag: a4c82efc-37be-4b32-9f37-2dcbed291a1e
+
+	measure 'Dân số ngoài bán kính' = CALCULATE(IF(COUNTROWS('So sánh') = 1, IF(NOT ISBLANK(MAX('So sánh'[Dân số đã biết])), MAX('So sánh'[Dân số đã biết]) - MAX('So sánh'[Đã bao phủ]))), 'So sánh'[Tập trạm] = "OPERATIONAL_CLEAN", 'So sánh'[Bán kính] = 3, 'So sánh'[Mã phương án] = "B0")
+		formatString: #,0
+		lineageTag: a2173f8b-888e-4541-9454-f55a845dd868
+
+	measure 'Tăng thêm theo phương án' = IF(COUNTROWS('So sánh') = 1, MAX('So sánh'[Tăng thêm]))
+		formatString: #,0
+		lineageTag: 3d148fab-2fb8-4894-b78e-7e5c37c456c1
+
+	measure 'Bao phủ sau phương án' = IF(COUNTROWS('So sánh') = 1, MAX('So sánh'[Tỷ lệ sau]))
+		formatString: 0.00%
+		lineageTag: 31c5aa32-e79a-416f-9586-974b4423882d
+
+	measure 'Tỷ lệ bao phủ hiện trạng' = CALCULATE([Bao phủ sau phương án], 'So sánh'[Tập trạm] = "OPERATIONAL_CLEAN", 'So sánh'[Bán kính] = 3, 'So sánh'[Mã phương án] = "B0")
+		formatString: 0.00%
+		lineageTag: 59045a34-2675-41da-8c5b-c7b577093ed4
+
+	measure 'Dân số có dữ liệu' = CALCULATE(SUM('So sánh'[Dân số đã biết]), 'So sánh'[Tập trạm]="OPERATIONAL_CLEAN", 'So sánh'[Bán kính]=3, 'So sánh'[Mã phương án]="B0")
+		formatString: #,0
+		lineageTag: 8812b403-f24c-4d84-b8f7-bce31589d025
+
+	measure 'Dân số trong 3 km' = CALCULATE(SUM('So sánh'[Đã bao phủ]), 'So sánh'[Tập trạm]="OPERATIONAL_CLEAN", 'So sánh'[Bán kính]=3, 'So sánh'[Mã phương án]="B0")
+		formatString: #,0
+		lineageTag: 17124409-06f0-4ace-92cc-d023f460a7a2
+
+	measure 'Dân số ngoài 3 km' = [Dân số có dữ liệu] - [Dân số trong 3 km]
+		formatString: #,0
+		lineageTag: ac73578a-b174-4943-afcf-a386f9725c2b
+
+	measure 'Tỷ lệ trong 3 km' = DIVIDE([Dân số trong 3 km],[Dân số có dữ liệu])
+		formatString: 0.00%
+		lineageTag: 8785e6b3-1606-4117-998c-0d0d25adb532
+
+	column Tỉnh
+		dataType: string
+		lineageTag: d9a51696-50fe-4443-97c4-e313cec6e081
+		summarizeBy: none
+		sourceColumn: ProvinceName
+
+	column 'Kịch bản'
+		dataType: string
+		lineageTag: 8edc2c8f-0572-4e57-b1b0-733318f5d152
+		summarizeBy: none
+		sourceColumn: ScenarioLabel
+
+	column 'Phương án'
+		dataType: string
+		lineageTag: 377ae3e0-fc58-4dfa-bb79-d9bc8d2efa12
+		summarizeBy: none
+		sourceColumn: MethodLabel
+
+	column 'Ứng viên'
+		dataType: string
+		lineageTag: c9fa32c8-3054-44f0-b3cb-18190b9093a7
+		summarizeBy: none
+		sourceColumn: CandidateId
+
+	column 'Trạng thái'
+		dataType: string
+		lineageTag: 76e49b48-d2de-4266-b2f5-229496bb53b0
+		summarizeBy: none
+		sourceColumn: StatusLabel
+
+	column 'Tập trạm'
+		dataType: string
+		lineageTag: a0ea3e52-bda6-42a4-9898-6ff52c6c9dcf
+		summarizeBy: none
+		sourceColumn: Baseline
+
+	column 'Bán kính'
+		dataType: int64
+		lineageTag: ae5f084b-17dc-412a-9482-2e939bc49354
+		summarizeBy: none
+		sourceColumn: RadiusKm
+
+	column 'Mã phương án'
+		dataType: string
+		lineageTag: e122bebd-7766-4f7d-a49e-e3f5dfd39a7e
+		summarizeBy: none
+		sourceColumn: MethodCode
+
+	column 'Lần chạy'
+		dataType: int64
+		lineageTag: c96a8b40-4d5b-439c-8009-53659ce7dd3d
+		summarizeBy: none
+		sourceColumn: RunKey
+
+	column 'Dân số đã biết'
+		dataType: double
+		lineageTag: 6f4e4b93-60ae-4028-875b-828da28b8b30
+		summarizeBy: none
+		sourceColumn: KnownPopulation
+
+	column 'Đã bao phủ'
+		dataType: double
+		lineageTag: 1d4dae33-df8c-4f04-aa13-fe672bc1521b
+		summarizeBy: none
+		sourceColumn: CoveredPopulation
+
+	column 'Tăng thêm'
+		dataType: double
+		lineageTag: e6b53cd8-d813-483a-8288-c91254967a7a
+		summarizeBy: none
+		sourceColumn: AdditionalPopulation
+
+	column 'Tỷ lệ sau'
+		dataType: double
+		lineageTag: ff206052-2868-4533-9449-577c411f09e8
+		summarizeBy: none
+		sourceColumn: AfterCoverageRate
+
+	partition 'So sánh' = m
+		mode: import
+		source = Odbc.Query("dsn=EVPlanningDW_Local", "SELECT p.ProvinceName, m.RunKey, s.Baseline, s.RadiusKm, m.MethodCode, m.CandidateId,#(lf)       CONCAT(s.RadiusKm, N' km · ', CASE s.Baseline WHEN 'OPERATIONAL_CLEAN' THEN N'Trạm hoạt động đã lọc' WHEN 'INSTALLED_CLEAN' THEN N'Trạm đã lắp đã lọc' ELSE N'Trạm hoạt động gồm tọa độ nghi vấn' END) AS ScenarioLabel,#(lf)       CASE m.MethodCode WHEN 'B0' THEN N'B0 · Hiện trạng' WHEN 'B1' THEN N'B1 · Tổng dân số lớn nhất' ELSE N'P · Dân số tăng thêm lớn nhất' END AS MethodLabel,#(lf)       CASE m.ResultStatus WHEN 'OK' THEN N'Đủ dữ liệu' WHEN 'NO_CANDIDATE' THEN N'Thiếu ứng viên' WHEN 'NO_DENOMINATOR' THEN N'Thiếu mẫu số' ELSE m.ResultStatus END AS StatusLabel,#(lf)       m.KnownPopulation, m.CoveredPopulation, m.AdditionalPopulation, m.AfterCoverageRate#(lf)FROM dbo.vMethodComparison m#(lf)JOIN dbo.DimProvince p ON p.ProvinceKey=m.ProvinceKey#(lf)JOIN dbo.AnalysisRun r ON r.RunKey=m.RunKey AND r.SetKey=1 AND r.Status='PUBLISHED' AND r.RuleHash=0x2bea5f0dd149545ea9c8131363485c6903469f9ac1bac4a2506f8af7a39d49fa#(lf)JOIN dbo.DimScenario s ON s.ScenarioKey=r.ScenarioKey OPTION (MAXDOP 1, MAX_GRANT_PERCENT=0.5)", [CommandTimeout=#duration(0,0,10,0)])
+
+	annotation PBI_ResultType = Table
+

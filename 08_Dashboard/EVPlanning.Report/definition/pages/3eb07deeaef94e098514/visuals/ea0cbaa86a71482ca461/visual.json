@@ -1,0 +1,179 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "ea0cbaa86a71482ca461",
+  "position": {
+    "x": 16,
+    "y": 498,
+    "z": 514,
+    "height": 152,
+    "width": 1242,
+    "tabOrder": 514
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Hoạt động"
+                    }
+                  },
+                  "Property": "Ngày"
+                }
+              },
+              "queryRef": "Hoạt động.Ngày",
+              "nativeQueryRef": "Ngày"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Hoạt động"
+                    }
+                  },
+                  "Property": "Số mẫu quan sát"
+                }
+              },
+              "queryRef": "Hoạt động.Số mẫu quan sát",
+              "nativeQueryRef": "Số mẫu quan sát"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Hoạt động"
+                    }
+                  },
+                  "Property": "Cực đại tại một trạm"
+                }
+              },
+              "queryRef": "Hoạt động.Cực đại tại một trạm",
+              "nativeQueryRef": "Cực đại tại một trạm"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Hoạt động"
+                    }
+                  },
+                  "Property": "Xe đang sạc bình quân"
+                }
+              },
+              "queryRef": "Hoạt động.Xe đang sạc bình quân",
+              "nativeQueryRef": "Xe đang sạc bình quân"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Hoạt động"
+                    }
+                  },
+                  "Property": "Giờ trạm có dữ liệu"
+                }
+              },
+              "queryRef": "Hoạt động.Giờ trạm có dữ liệu",
+              "nativeQueryRef": "Giờ trạm có dữ liệu"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Hoạt động"
+                    }
+                  },
+                  "Property": "Số trạm có quan sát"
+                }
+              },
+              "queryRef": "Hoạt động.Số trạm có quan sát",
+              "nativeQueryRef": "Số trạm có quan sát"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "Hoạt động"
+                  }
+                },
+                "Property": "Ngày"
+              }
+            },
+            "direction": "Ascending"
+          }
+        ]
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Đối chiếu quan sát · giữ mỗi mẫu tối đa 900 giây'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "6a2caf78dc8cf359a978",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "So sánh"
+              }
+            },
+            "Property": "Tỉnh"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "86e93d12a0a2fa99f819",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "So sánh"
+              }
+            },
+            "Property": "Dân số ngoài bán kính"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
+  }
+}

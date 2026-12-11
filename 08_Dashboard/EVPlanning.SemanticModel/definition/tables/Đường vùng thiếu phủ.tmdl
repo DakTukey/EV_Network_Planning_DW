@@ -1,0 +1,41 @@
+table 'Đường vùng thiếu phủ'
+	lineageTag: 74cb245f-d576-416f-b41e-e61c8e5bf2b0
+
+	measure 'Chiều dài đường (km)' = IF(HASONEVALUE('Đường vùng thiếu phủ'[Tỉnh]), DIVIDE(SUM('Đường vùng thiếu phủ'[Mét trong tập ô]),1000))
+		formatString: #,0.00
+		lineageTag: a19707d5-cfbc-49e5-9334-de06be46a358
+
+	measure 'Số ô thiếu đường' = IF(HASONEVALUE('Đường vùng thiếu phủ'[Tỉnh]), MAX('Đường vùng thiếu phủ'[Ô thiếu đường]))
+		formatString: #,0
+		lineageTag: 4ff71c39-6a2e-40ce-95a7-d01891191983
+
+	column Tỉnh
+		dataType: string
+		lineageTag: ef4f6c27-a159-457a-8b4a-7149af2793c0
+		summarizeBy: none
+		sourceColumn: ProvinceName
+
+	column 'Nhóm đường'
+		dataType: string
+		lineageTag: 5b8d4dac-393d-4d54-8ea0-9aaf7266901e
+		summarizeBy: none
+		sourceColumn: RoadClass
+
+	column 'Mét trong tập ô'
+		dataType: double
+		lineageTag: bd9d4d7b-cabc-4ee1-945f-7de3172c7cec
+		summarizeBy: none
+		sourceColumn: LengthM
+
+	column 'Ô thiếu đường'
+		dataType: int64
+		lineageTag: a38efa09-036b-4203-add0-d92868d081e7
+		summarizeBy: none
+		sourceColumn: MissingRoadCells
+
+	partition 'Đường vùng thiếu phủ' = m
+		mode: import
+		source = Odbc.Query("dsn=EVPlanningDW_Local", "WITH cells AS (#(lf) SELECT DISTINCT p.ProvinceKey,p.ProvinceName,c.CellKey,s.RoadVersion#(lf) FROM dbo.FactCellCoverage c JOIN dbo.AnalysisRun r ON r.RunKey=c.RunKey AND r.SetKey=1 AND r.Status='PUBLISHED' AND r.RuleHash=0x2bea5f0dd149545ea9c8131363485c6903469f9ac1bac4a2506f8af7a39d49fa#(lf) JOIN dbo.DimScenario z ON z.ScenarioKey=r.ScenarioKey AND z.Baseline='OPERATIONAL_CLEAN' AND z.RadiusKm=3#(lf) JOIN dbo.SourceSet s ON s.SetKey=r.SetKey#(lf) JOIN dbo.DimCommune a ON a.CommuneKey=c.CommuneKey JOIN dbo.DimProvince p ON p.ProvinceKey=a.ProvinceKey#(lf) WHERE c.IsCovered=0 AND c.PopulationAllocated IS NOT NULL#(lf))#(lf)SELECT c.ProvinceName,g.RoadClass,SUM(f.LengthM) AS LengthM,#(lf) SUM(CASE WHEN f.CellKey IS NULL THEN 1 ELSE 0 END) AS MissingRoadCells#(lf)FROM cells c CROSS JOIN dbo.DimRoadClass g#(lf)LEFT JOIN dbo.FactCellRoad f ON f.CellKey=c.CellKey AND f.RoadVersion=c.RoadVersion AND f.RoadClass=g.RoadClass#(lf)GROUP BY c.ProvinceName,g.RoadClass OPTION (MAXDOP 1, MAX_GRANT_PERCENT=0.5)", [CommandTimeout=#duration(0,0,10,0)])
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,38 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "fa55787513de4931aaf0",
+  "position": {
+    "x": 18,
+    "y": 625,
+    "width": 1238,
+    "height": 74,
+    "z": 9000,
+    "tabOrder": 9000
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Trạm hoạt động đã lọc · 3 km. Chỉ cộng đường trên các ô ngoài bán kính có dân số đã biết. Mỗi ô tính một lần trong tỉnh. Bảng xã giữ cả ô thiếu dân số.",
+                    "textStyle": {
+                      "fontSize": "10pt",
+                      "fontFamily": "Segoe UI",
+                      "color": "#414141"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

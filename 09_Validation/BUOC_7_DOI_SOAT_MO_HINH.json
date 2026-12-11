@@ -1,0 +1,234 @@
+﻿{
+    "checkedAtUtc":  "2026-11-23T15:27:15.4586947Z",
+    "powerBiProcess":  34920,
+    "scope":  "Saved SQL queries versus imported values, all nine tables. Does not certify UI behavior or official course requirements.",
+    "tables":  [
+                   {
+                       "table":  "Bao phủ xã",
+                       "sqlRows":  3321,
+                       "modelRows":  3321,
+                       "differentValues":  0,
+                       "duplicateKeys":  0,
+                       "maxNumericDifference":  7.2759576141834259E-12,
+                       "passed":  true,
+                       "examples":  [
+
+                                    ]
+                   },
+                   {
+                       "table":  "Hoạt động",
+                       "sqlRows":  5754,
+                       "modelRows":  5754,
+                       "differentValues":  0,
+                       "duplicateKeys":  0,
+                       "maxNumericDifference":  0,
+                       "passed":  true,
+                       "examples":  [
+
+                                    ]
+                   },
+                   {
+                       "table":  "Hạ tầng",
+                       "sqlRows":  68,
+                       "modelRows":  68,
+                       "differentValues":  0,
+                       "duplicateKeys":  0,
+                       "maxNumericDifference":  0,
+                       "passed":  true,
+                       "examples":  [
+
+                                    ]
+                   },
+                   {
+                       "table":  "Nguồn sử dụng",
+                       "sqlRows":  7,
+                       "modelRows":  7,
+                       "differentValues":  0,
+                       "duplicateKeys":  0,
+                       "maxNumericDifference":  0,
+                       "passed":  true,
+                       "examples":  [
+
+                                    ]
+                   },
+                   {
+                       "table":  "So sánh",
+                       "sqlRows":  918,
+                       "modelRows":  918,
+                       "differentValues":  0,
+                       "duplicateKeys":  0,
+                       "maxNumericDifference":  0,
+                       "passed":  true,
+                       "examples":  [
+
+                                    ]
+                   },
+                   {
+                       "table":  "Vị trí trạm",
+                       "sqlRows":  19017,
+                       "modelRows":  19017,
+                       "differentValues":  20,
+                       "duplicateKeys":  0,
+                       "maxNumericDifference":  1.4210854715202004E-14,
+                       "passed":  false,
+                       "examples":  [
+                                        {
+                                            "column":  "Tên trạm",
+                                            "key":  "9:C.HNO1171",
+                                            "model":  "Nhượng Quyền Tư Nhân Nguyễn Văn Ngọc",
+                                            "sql":  "Nhượng Quyền Tư Nhân Nguyễn văn Ngọc"
+                                        },
+                                        {
+                                            "column":  "Tên trạm",
+                                            "key":  "9:C.HNO0935",
+                                            "model":  "NQ FAST+ NEWWAY HOÀI ĐỨC",
+                                            "sql":  "NQ FAST+ NEWWAY Hoài Đức"
+                                        },
+                                        {
+                                            "column":  "Tên trạm",
+                                            "key":  "9:C.HNO1394",
+                                            "model":  "NQ Tư nhân Nguyễn Quang Huy",
+                                            "sql":  "NQ Tư Nhân Nguyễn Quang Huy"
+                                        },
+                                        {
+                                            "column":  "Tên trạm",
+                                            "key":  "9:C.HNO0837",
+                                            "model":  "Nhượng Quyền Tư Nhân Nguyễn Văn Thắng",
+                                            "sql":  "Nhượng quyền Tư Nhân Nguyễn Văn Thắng"
+                                        },
+                                        {
+                                            "column":  "Tên trạm",
+                                            "key":  "9:C.VPH0160",
+                                            "model":  "Nhượng Quyền Tư Nhân Nguyễn văn Chiến",
+                                            "sql":  "Nhượng Quyền Tư Nhân Nguyễn Văn Chiến"
+                                        },
+                                        {
+                                            "column":  "Tên trạm",
+                                            "key":  "10:C.PTH13584",
+                                            "model":  "NQ Tư Nhân Nguyễn Văn Nghĩa",
+                                            "sql":  "NQ TƯ nhân NGUYỄN VĂN NGHĨA"
+                                        },
+                                        {
+                                            "column":  "Tên trạm",
+                                            "key":  "10:C.HNO14249",
+                                            "model":  "TƯ NHÂN Trần Văn Thịnh,Đội 4 an duyệt, Hương Sơn, Hà Nội.",
+                                            "sql":  "Tư nhân Trần Văn Thịnh,Đội 4 an duyệt, Hương Sơn, Hà Nội."
+                                        },
+                                        {
+                                            "column":  "Tên trạm",
+                                            "key":  "9:C.BGI0142",
+                                            "model":  "Nq Tư Nhân Trần Công Anh",
+                                            "sql":  "NQ Tư Nhân Trần Công Anh"
+                                        },
+                                        {
+                                            "column":  "Tên trạm",
+                                            "key":  "10:C.HYE12082",
+                                            "model":  "NQ Tư Nhân Nguyễn Xuân Trường",
+                                            "sql":  "NQ Tư Nhân NGUYỄN XUÂN TRƯỜNG"
+                                        },
+                                        {
+                                            "column":  "Tên trạm",
+                                            "key":  "9:C.HNA0047",
+                                            "model":  "Nhượng Quyền Tư Nhân Nguyễn Văn Dương",
+                                            "sql":  "Nhượng quyền Tư Nhân Nguyễn Văn Dương"
+                                        },
+                                        {
+                                            "column":  "Tên trạm",
+                                            "key":  "9:C.LDO0069",
+                                            "model":  "Nhượng quyền TRẦN THANH TÂN",
+                                            "sql":  "Nhượng quyền Trần Thanh Tân"
+                                        },
+                                        {
+                                            "column":  "Tên trạm",
+                                            "key":  "9:C.NAN0148",
+                                            "model":  "Nhượng Quyền Tư Nhân Nguyễn văn Thanh",
+                                            "sql":  "Nhượng Quyền Tư Nhân Nguyễn Văn Thanh"
+                                        },
+                                        {
+                                            "column":  "Tên trạm",
+                                            "key":  "9:C.QNI0120",
+                                            "model":  "Nhượng Quyền TN Nguyễn Văn Hải",
+                                            "sql":  "Nhượng Quyền TN Nguyễn văn Hải"
+                                        },
+                                        {
+                                            "column":  "Tên trạm",
+                                            "key":  "9:C.QBI0079",
+                                            "model":  "Nhượng quyền Nguyễn Văn Minh",
+                                            "sql":  "Nhượng Quyền Nguyễn Văn Minh"
+                                        },
+                                        {
+                                            "column":  "Tên trạm",
+                                            "key":  "9:C.TGI0076",
+                                            "model":  "Nhượng quyền VIP - Công ty Ô tô Tâm Phong 02",
+                                            "sql":  "Nhượng quyền VIP - Công ty ô tô Tâm Phong 02"
+                                        },
+                                        {
+                                            "column":  "Tên trạm",
+                                            "key":  "9:C.LCA0133",
+                                            "model":  "NQ Tư Nhân Hoàng Hải Auto",
+                                            "sql":  "NQ Tư Nhân HOÀNG HẢI AUTO"
+                                        },
+                                        {
+                                            "column":  "Tên trạm",
+                                            "key":  "10:C.TQU10594",
+                                            "model":  "NQ Tư Nhân Nguyễn Văn Thái",
+                                            "sql":  "NQ Tư Nhân NGUYỄN VĂN THÁI"
+                                        },
+                                        {
+                                            "column":  "Tên trạm",
+                                            "key":  "9:C.LDO0122",
+                                            "model":  "Nhượng quyền Tư nhân Nguyễn Đức Anh",
+                                            "sql":  "Nhượng Quyền Tư Nhân Nguyễn Đức Anh"
+                                        },
+                                        {
+                                            "column":  "Tên trạm",
+                                            "key":  "9:C.THO0327",
+                                            "model":  "NQ Tư Nhân Nguyễn Văn Hà",
+                                            "sql":  "NQ Tư Nhân Nguyễn văn hà"
+                                        },
+                                        {
+                                            "column":  "Tên trạm",
+                                            "key":  "9:C.BNI0088",
+                                            "model":  "NQ Công ty Cổ Phần Vasia",
+                                            "sql":  "NQ Công ty cổ phần Vasia"
+                                        }
+                                    ]
+                   },
+                   {
+                       "table":  "Đường vùng thiếu phủ",
+                       "sqlRows":  306,
+                       "modelRows":  306,
+                       "differentValues":  0,
+                       "duplicateKeys":  0,
+                       "maxNumericDifference":  3.7252902984619141E-09,
+                       "passed":  true,
+                       "examples":  [
+
+                                    ]
+                   },
+                   {
+                       "table":  "Địa phương",
+                       "sqlRows":  34,
+                       "modelRows":  34,
+                       "differentValues":  0,
+                       "duplicateKeys":  0,
+                       "maxNumericDifference":  0,
+                       "passed":  true,
+                       "examples":  [
+
+                                    ]
+                   },
+                   {
+                       "table":  "Ứng viên",
+                       "sqlRows":  26415,
+                       "modelRows":  26415,
+                       "differentValues":  0,
+                       "duplicateKeys":  0,
+                       "maxNumericDifference":  4.6566128730773926E-10,
+                       "passed":  true,
+                       "examples":  [
+
+                                    ]
+                   }
+               ]
+}

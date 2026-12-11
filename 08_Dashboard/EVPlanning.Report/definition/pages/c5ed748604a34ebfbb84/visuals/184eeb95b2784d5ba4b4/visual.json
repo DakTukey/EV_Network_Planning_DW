@@ -1,0 +1,116 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "184eeb95b2784d5ba4b4",
+  "position": {
+    "x": 630,
+    "y": 180,
+    "z": 810,
+    "height": 430,
+    "width": 625,
+    "tabOrder": 810
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Bao phủ xã"
+                    }
+                  },
+                  "Property": "Xã"
+                }
+              },
+              "queryRef": "Bao phủ xã.Xã",
+              "nativeQueryRef": "Xã"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Bao phủ xã"
+                    }
+                  },
+                  "Property": "Mã xã"
+                }
+              },
+              "queryRef": "Bao phủ xã.Mã xã",
+              "nativeQueryRef": "Mã xã"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Bao phủ xã"
+                    }
+                  },
+                  "Property": "Dân cư ngoài 3 km"
+                }
+              },
+              "queryRef": "Bao phủ xã.Dân cư ngoài 3 km",
+              "nativeQueryRef": "Dân cư ngoài 3 km"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Bao phủ xã"
+                    }
+                  },
+                  "Property": "Ô dân số chưa xác định"
+                }
+              },
+              "queryRef": "Bao phủ xã.Ô dân số chưa xác định",
+              "nativeQueryRef": "Ô dân số chưa xác định"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Bao phủ xã"
+                    }
+                  },
+                  "Property": "Số ô"
+                }
+              },
+              "queryRef": "Bao phủ xã.Số ô",
+              "nativeQueryRef": "Số ô"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Dân số ngoài 3 km và ô dân số chưa xác định theo xã'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

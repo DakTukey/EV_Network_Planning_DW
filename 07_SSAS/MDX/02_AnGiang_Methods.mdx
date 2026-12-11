@@ -1,0 +1,5 @@
+SELECT {[Measures].[KnownPopulation], [Measures].[CoveredPopulation], [Measures].[OutsidePopulation],
+ [Measures].[Gain], [Measures].[AfterRate]} ON COLUMNS,
+ {[Method].[Method].&[B0], [Method].[Method].&[B1], [Method].[Method].&[P]} ON ROWS
+FROM [Planning]
+WHERE ([Province].[Province].&[91], [Network].[Network].&[OPERATIONAL_CLEAN], [Radius].[Radius].&[3])

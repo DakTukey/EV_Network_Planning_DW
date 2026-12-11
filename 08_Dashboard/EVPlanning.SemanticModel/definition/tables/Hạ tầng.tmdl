@@ -1,0 +1,31 @@
+table 'Hạ tầng'
+	lineageTag: 356a4fcb-9d3d-495e-a5da-3ec7a232c8c1
+
+	measure 'Số trạm' = SUM('Hạ tầng'[Trạm trong nhóm])
+		formatString: #,0
+		lineageTag: cc655eb4-8de3-4bd2-b7bd-8f85e06a5ece
+
+	column Tỉnh
+		dataType: string
+		lineageTag: 09a16cd9-6113-4fc1-9128-bc8b200bc76a
+		summarizeBy: none
+		sourceColumn: ProvinceName
+
+	column 'Trạng thái trạm'
+		dataType: string
+		lineageTag: cb916c0e-483f-4d08-a126-3de8a2958134
+		summarizeBy: none
+		sourceColumn: OpStatus
+
+	column 'Trạm trong nhóm'
+		dataType: int64
+		lineageTag: c2e53b29-3fb5-4921-a20f-10551b1f96dc
+		summarizeBy: none
+		sourceColumn: StationCount
+
+	partition 'Hạ tầng' = m
+		mode: import
+		source = Odbc.Query("dsn=EVPlanningDW_Local", "SELECT COALESCE(p.ProvinceName,N'Chưa gán tỉnh') AS ProvinceName, f.OpStatus, COUNT_BIG(*) AS StationCount#(lf)FROM dbo.FactStationSnapshot f#(lf)JOIN dbo.SourceSet s ON s.SetKey=1 AND s.StationVersion=f.StationVersion#(lf)LEFT JOIN dbo.DimCommune c ON c.CommuneKey=f.CommuneKey#(lf)LEFT JOIN dbo.DimProvince p ON p.ProvinceKey=c.ProvinceKey#(lf)GROUP BY p.ProvinceName,f.OpStatus", [CommandTimeout=#duration(0,0,10,0)])
+
+	annotation PBI_ResultType = Table
+

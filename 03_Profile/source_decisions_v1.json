@@ -1,0 +1,78 @@
+{
+  "decision_version": "source_decisions_v1",
+  "decided_on": "2026-11-16",
+  "source_root_relative_to_project": "../vgreen-charging-siting-data",
+  "source_snapshot_id": "2026-07-20",
+  "source_frozen_at": "2026-07-31T12:29:41.240482+07:00",
+  "source_manifest": "03_Profile/results/step2/selected_source_manifest.json",
+  "foundation_scope": "source_covered_vietnam_public_car_stations",
+  "aoi": {
+    "name": "Thành phố Đà Nẵng",
+    "province_field": "matinh",
+    "province_code": "48",
+    "boundary_source": "interim/vnsdi/communes.parquet",
+    "boundary_effective_date_as_recorded": "16/6/2025",
+    "boundary_publication_date_as_recorded": "13/07/2025"
+  },
+  "foundation_filter": {
+    "is_operational": true,
+    "access": "PUBLIC",
+    "is_primary": true,
+    "coord_resolved": true,
+    "vehicle_class": "CAR",
+    "require_valid_coordinates": true
+  },
+  "coverage": {
+    "main_baseline": "OPERATIONAL_CLEAN",
+    "main_status": ["OPERATIONAL"],
+    "excluded_coordinate_flags": ["DUP_COORD_SUSPECT"],
+    "sensitivity_baselines": ["INSTALLED_CLEAN", "OPERATIONAL_WITH_SUSPECT"],
+    "station_search_scope": "all_national_eligible_stations",
+    "radius_km": [1, 3, 5],
+    "distance_method": "haversine_great_circle_from_h3_cell_centroid",
+    "earth_radius_km": 6371.0088,
+    "h3_resolution": 8
+  },
+  "population": {
+    "file": "interim/worldpop/worldpop_pop_2025_h3.parquet",
+    "column": "pop",
+    "vintage": 2025,
+    "allocation_weight": "interim/admin/cell_commune.parquet:w",
+    "denominator": "known_2025_population_allocated_to_aoi",
+    "missing_policy": "UNKNOWN_POPULATION_never_impute_nodata_zero",
+    "unmapped_policy": "retain_as_unallocated",
+    "communes_without_bridge_policy": "out_of_measured_scope_display_unknown"
+  },
+  "candidates": {
+    "file": "processed/candidate_sites.parquet",
+    "admin_l1_code": "48",
+    "is_existing": false,
+    "excluded_anchor_types": ["gapfill_synthetic"],
+    "require_inside_aoi_polygon": true,
+    "comparison": "one_added_station_at_a_time_fixed_candidate_pool",
+    "source_generation_radius_km": 3
+  },
+  "telemetry": {
+    "file": "interim/evcs_timeseries.tar.zst",
+    "station_key": "CSV_filename_stem_to_station_code",
+    "timestamp_unit": "unix_milliseconds",
+    "analysis_timezone": "Asia/Ho_Chi_Minh_UTC+07",
+    "main_forward_cap_seconds": 900,
+    "sensitivity_caps_seconds": [300, 900, 1800],
+    "stop_at_hour_end": true,
+    "backfill": false,
+    "manufacture_missing_hours": false,
+    "duration_precision": "fractional_seconds_from_milliseconds",
+    "mean_formula": "sum(car_seconds)/sum(covered_seconds)",
+    "duplicate_policy": "exact_duplicate_log_and_deduplicate_conflict_quarantine"
+  },
+  "roads": {
+    "file": "interim/osm/osm_roads_h3.parquet",
+    "sum_columns_prefix": "m_",
+    "length_unit": "metres",
+    "missing_policy": "NULL_NO_ROAD_RECORD",
+    "use": "descriptive_context_only_no_routing_or_site_access_claim"
+  },
+  "course_rubric_status": "D8_novelty_meaningfulness_baseline_received_other_details_pending",
+  "course_criterion_user_provided": "Nên lựa chọn đề tài/giải pháp có tính mới, có ý nghĩa, có baseline sẽ được đánh giá cao"
+}

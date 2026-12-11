@@ -1,0 +1,40 @@
+{
+  "batch": 2,
+  "staged_rows": {
+    "Population": 303319,
+    "Station": 19507,
+    "Commune": 3321,
+    "CellCommune": 395276,
+    "Road": 255052,
+    "Candidate": 16686,
+    "Observation": 18630532
+  },
+  "matched_candidate_decisions": 2940,
+  "road_measure_mismatches": 0,
+  "station_hour_profiles": [
+    {
+      "cap_seconds": 900,
+      "rows": 2211042,
+      "stations": 18818,
+      "samples": 18038335,
+      "car_seconds": "4439617419.985",
+      "covered_seconds": "4400921513.347"
+    },
+    {
+      "cap_seconds": 1800,
+      "rows": 2211042,
+      "stations": 18818,
+      "samples": 18038335,
+      "car_seconds": "4848466659.267",
+      "covered_seconds": "5405014741.623"
+    },
+    {
+      "cap_seconds": 300,
+      "rows": 2211042,
+      "stations": 18818,
+      "samples": 18038335,
+      "car_seconds": "3253486525.441",
+      "covered_seconds": "2579383884.470"
+    }
+  ]
+}

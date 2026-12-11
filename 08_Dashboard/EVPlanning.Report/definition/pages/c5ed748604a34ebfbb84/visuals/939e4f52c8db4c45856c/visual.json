@@ -1,0 +1,79 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "939e4f52c8db4c45856c",
+  "position": {
+    "x": 18,
+    "y": 180,
+    "z": 198,
+    "height": 430,
+    "width": 590,
+    "tabOrder": 198
+  },
+  "visual": {
+    "visualType": "clusteredBarChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Đường vùng thiếu phủ"
+                    }
+                  },
+                  "Property": "Nhóm đường"
+                }
+              },
+              "queryRef": "Đường vùng thiếu phủ.Nhóm đường",
+              "nativeQueryRef": "Nhóm đường",
+              "active": true
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Đường vùng thiếu phủ"
+                    }
+                  },
+                  "Property": "Chiều dài đường (km)"
+                }
+              },
+              "queryRef": "Đường vùng thiếu phủ.Chiều dài đường (km)",
+              "nativeQueryRef": "Chiều dài đường (km)"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Km đường trong các ô ngoài bán kính 3 km giao tỉnh'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "abc023205e94484fa615",
+  "position": {
+    "x": 18,
+    "y": 662,
+    "width": 1235,
+    "height": 47,
+    "z": 9000,
+    "tabOrder": 9000
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "WorldPop 2025 · snapshot trạm 20/07/2026 · quan sát sạc 13–21/07/2026 (UTC+7). Dân số phủ tính trên phần có dữ liệu; ngày hoạt động chỉ lọc quan sát sạc.",
+                    "textStyle": {
+                      "fontSize": "10pt",
+                      "fontFamily": "Segoe UI",
+                      "color": "#414141"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "abc023205e94484fa615",
+  "position": {
+    "x": 16,
+    "y": 630,
+    "width": 1240,
+    "height": 70,
+    "z": 9000,
+    "tabOrder": 9000
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Chọn một tỉnh và một xã để thu hẹp bản đồ. Mỗi chấm là tâm ô H3. Km đường là số đo toàn ô, chỉ hiện ở ô ngoài 3 km có dân số đã biết và có bản ghi đường. Không cộng các dòng ô giao nhiều xã.",
+                    "textStyle": {
+                      "fontSize": "10pt",
+                      "fontFamily": "Segoe UI",
+                      "color": "#414141"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

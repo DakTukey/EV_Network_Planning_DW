@@ -1,0 +1,23 @@
+model Model
+	culture: vi-VN
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: vi-VN
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation PBI_QueryOrder = ["So sánh","Hạ tầng","Hoạt động","Đường vùng thiếu phủ","Ứng viên","Bao phủ xã","Vị trí trạm","Nguồn sử dụng","Địa phương","Ô bao phủ"]
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table 'So sánh'
+ref table 'Hạ tầng'
+ref table 'Hoạt động'
+ref table 'Đường vùng thiếu phủ'
+ref table 'Ứng viên'
+ref table 'Bao phủ xã'
+ref table 'Vị trí trạm'
+ref table 'Nguồn sử dụng'
+ref table 'Địa phương'
+ref table 'Ô bao phủ'
+

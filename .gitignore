@@ -1,0 +1,18 @@
+# Python
+**/__pycache__/
+*.py[cod]
+*$py.class
+
+# SSIS build & user files
+06_SSIS/bin/
+06_SSIS/obj/
+06_SSIS/*.dtproj.user
+
+# Power BI transient/cache files
+**/.pbi/localSettings.json
+**/.pbi/cache.abf
+**/.pbi/before-refresh*
+
+# OS / Editor
+.DS_Store
+Thumbs.db

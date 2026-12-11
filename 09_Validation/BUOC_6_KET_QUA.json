@@ -1,0 +1,65 @@
+{
+  "checked_utc": "2026-11-23T11:07:51.244648+00:00",
+  "set_key": 1,
+  "published_runs": [
+    {
+      "run_key": 4,
+      "baseline": "INSTALLED_CLEAN",
+      "radius_km": 1
+    },
+    {
+      "run_key": 5,
+      "baseline": "INSTALLED_CLEAN",
+      "radius_km": 3
+    },
+    {
+      "run_key": 6,
+      "baseline": "INSTALLED_CLEAN",
+      "radius_km": 5
+    },
+    {
+      "run_key": 1,
+      "baseline": "OPERATIONAL_CLEAN",
+      "radius_km": 1
+    },
+    {
+      "run_key": 2,
+      "baseline": "OPERATIONAL_CLEAN",
+      "radius_km": 3
+    },
+    {
+      "run_key": 3,
+      "baseline": "OPERATIONAL_CLEAN",
+      "radius_km": 5
+    },
+    {
+      "run_key": 7,
+      "baseline": "OPERATIONAL_WITH_SUSPECT",
+      "radius_km": 1
+    },
+    {
+      "run_key": 8,
+      "baseline": "OPERATIONAL_WITH_SUSPECT",
+      "radius_km": 3
+    },
+    {
+      "run_key": 9,
+      "baseline": "OPERATIONAL_WITH_SUSPECT",
+      "radius_km": 5
+    }
+  ],
+  "matched_rows": {
+    "vProvinceCoverage": 306,
+    "vCandidateSummary": 26415,
+    "vMethodComparison": 918
+  },
+  "failed_run_visibility": "passed",
+  "fact_counts": {
+    "FactStationSnapshot": 19017,
+    "FactStationHour": 6633126,
+    "FactCellPopulation": 303319,
+    "FactCellRoad": 2295468,
+    "FactCellCoverage": 3557484,
+    "FactCandidateCellGain": 1498998
+  }
+}

@@ -1,0 +1,97 @@
+[
+  {
+    "path": "results\\step2_v2\\baseline_method_comparison.csv",
+    "bytes": 114597,
+    "sha256": "c0c1a7304ff31fc0e912755e9f6aeb46212ac8cc0090bec589ead015e82124dc"
+  },
+  {
+    "path": "results\\step2_v2\\candidate_admin_exceptions.csv",
+    "bytes": 954,
+    "sha256": "807ad6e76202d009530a6489a3520ced679c2b1b57337b677618d4d35c6c3132"
+  },
+  {
+    "path": "results\\step2_v2\\candidate_admin_resolution.csv",
+    "bytes": 242720,
+    "sha256": "406df0524235932b765557e3a93007a897a18be7572434c50ee9e86b9dcd8b5d"
+  },
+  {
+    "path": "results\\step2_v2\\candidate_gains.csv",
+    "bytes": 2403930,
+    "sha256": "f0e1462a7d5d2f7260add07ef800392970574d372487e24c811a9ede624d95c6"
+  },
+  {
+    "path": "results\\step2_v2\\communes_without_bridge.csv",
+    "bytes": 174,
+    "sha256": "ad63d9479d640d20a20149b742a4b6863427f57e6679476821913ecbdfee5494"
+  },
+  {
+    "path": "results\\step2_v2\\coverage_by_province.csv",
+    "bytes": 30579,
+    "sha256": "90309f674f452d1f376ba22be39b2186218ae484da3c1bd6b4dcf78e1cc3033f"
+  },
+  {
+    "path": "results\\step2_v2\\coverage_national.csv",
+    "bytes": 964,
+    "sha256": "dca3bf933044007585ff6e472b8bb0f3218cbc965fda5f6fbe91125481d74b1d"
+  },
+  {
+    "path": "results\\step2_v2\\indexed_distance_validation.csv",
+    "bytes": 20183,
+    "sha256": "c689427d85b9c5cb50f302e8631ffa65ed79e8b563df3e03fd014d95fa01355e"
+  },
+  {
+    "path": "results\\step2_v2\\missing_population_by_province.csv",
+    "bytes": 1459,
+    "sha256": "a22d1aa9c372cc063ed4e29580fbfee6fb7d0fe5468dc6050b49f45ab80b85f2"
+  },
+  {
+    "path": "results\\step2_v2\\national_validation.json",
+    "bytes": 1448,
+    "sha256": "032d25cb8cf05dc7e9e04f8d943b1337cc60966d4d5148fefd4b74fd5c4e10a1"
+  },
+  {
+    "path": "results\\step2_v2\\population_unallocated.csv",
+    "bytes": 8446,
+    "sha256": "6c56f3c413975807c1e29b2e03d18a994c672c19e344fe678599ce3d76a887fa"
+  },
+  {
+    "path": "results\\step2_v2\\province_readiness_v2.csv",
+    "bytes": 3057,
+    "sha256": "b90eb400b43fe4880522f08840d06a2369747c9497850d2e8789a763e4a7e744"
+  },
+  {
+    "path": "results\\step2_v2\\raster_population_check.csv",
+    "bytes": 555071,
+    "sha256": "21b445b145451e9ed1ed55106db258eb3cc2da0b6a9618a982a9f39a170a1ad8"
+  },
+  {
+    "path": "results\\step2_v2\\selected_source_manifest.json",
+    "bytes": 16149,
+    "sha256": "f555338d56c352021a7b55a109e93d7c0fdbabfe22eee6574eaccaf61c9285d8"
+  },
+  {
+    "path": "results\\step2_v2\\station_selection.csv",
+    "bytes": 1580844,
+    "sha256": "577bc50ed360fcff15470571fed13a41f8f31a0de549f84313878566b1cac526"
+  },
+  {
+    "path": "finalize_national_sources.py",
+    "bytes": 16587,
+    "sha256": "14d82110b9c0c89b038460374379701b721874123142db0e44c70f7c82192e62"
+  },
+  {
+    "path": "results/step2/decision_checks.json",
+    "bytes": 3386,
+    "sha256": "2986509439e6cf0cffecb77e65710a2b405068d8e75a48fe5ced642dcc4a1880"
+  },
+  {
+    "path": "results/step2/telemetry_station_profile.csv",
+    "bytes": 1777316,
+    "sha256": "6d2957f9cf9c74fed120a1513ccf517efae7fa3d64202204568b8b03dd4c91e6"
+  },
+  {
+    "path": "results/step2/source_columns.csv",
+    "bytes": 8185,
+    "sha256": "0d9356efae99d45e2364f197ab8492c06c14646b545a04617f4d8956becfa333"
+  }
+]

@@ -1,0 +1,77 @@
+table 'Hoạt động'
+	lineageTag: f7f3765c-abd0-4336-a85e-867b6f9fbedb
+
+	measure 'Xe đang sạc bình quân' = DIVIDE(SUM('Hoạt động'[Xe giây]), SUM('Hoạt động'[Giây có quan sát]))
+		formatString: 0.00
+		lineageTag: b2f5c5e6-6b5d-4eed-8b70-dd044333cb03
+
+	measure 'Số mẫu quan sát' = SUM('Hoạt động'[Mẫu])
+		formatString: #,0
+		lineageTag: 29894b16-3310-40ec-bc7e-ae47dd0ffb7d
+
+	measure 'Cực đại tại một trạm' = MAX('Hoạt động'[Cực đại])
+		formatString: #,0
+		lineageTag: feaee879-c56b-414c-965a-9b3e55c7b4a8
+
+	measure 'Giờ trạm có dữ liệu' = DIVIDE(SUM('Hoạt động'[Giây có quan sát]),3600)
+		formatString: #,0.00
+		lineageTag: fd95e830-a28c-4da7-9a7f-4d2912e48c77
+
+	measure 'Số trạm có quan sát' = DISTINCTCOUNT('Hoạt động'[Mã trạm])
+		formatString: #,0
+		lineageTag: 762228fa-07cb-4d36-83ce-a447bc38c90c
+
+	column Tỉnh
+		dataType: string
+		lineageTag: 75f80685-e893-4088-9257-d4d747b2beef
+		summarizeBy: none
+		sourceColumn: ProvinceName
+
+	column Ngày
+		dataType: string
+		lineageTag: 81cc33c2-7fc2-4b5b-84a7-5261948c0c71
+		summarizeBy: none
+		sourceColumn: LocalDay
+
+	column Giờ
+		dataType: int64
+		lineageTag: 83b611e0-c4f0-4731-8820-d89aaaadbd26
+		summarizeBy: none
+		sourceColumn: LocalHour
+
+	column 'Xe giây'
+		dataType: double
+		lineageTag: 8e4920d8-b6a5-4536-b3c9-378e7204d17e
+		summarizeBy: none
+		sourceColumn: CarSeconds
+
+	column 'Giây có quan sát'
+		dataType: double
+		lineageTag: f2b7102b-933e-4b5a-87bf-d74d3019148a
+		summarizeBy: none
+		sourceColumn: CoveredSeconds
+
+	column Mẫu
+		dataType: int64
+		lineageTag: e0e5c349-fb43-4972-aa6c-4a780eb4b532
+		summarizeBy: none
+		sourceColumn: Samples
+
+	column 'Cực đại'
+		dataType: int64
+		lineageTag: 2f8327a8-bc1b-44cb-aed0-af0f372801db
+		summarizeBy: none
+		sourceColumn: MaxCars
+
+	column 'Mã trạm'
+		dataType: string
+		lineageTag: d8e0dd8e-9b88-4a25-97bc-bfd2a45db44a
+		summarizeBy: none
+		sourceColumn: StationCode
+
+	partition 'Hoạt động' = m
+		mode: import
+		source = Odbc.Query("dsn=EVPlanningDW_Local", "SELECT COALESCE(p.ProvinceName,N'Chưa gán tỉnh') AS ProvinceName, d.StationCode, CONVERT(char(10), f.DateKey, 23) AS LocalDay, f.HourKey AS LocalHour,#(lf)       f.CarSeconds AS CarSeconds, f.CoveredSeconds AS CoveredSeconds, f.SampleCount AS Samples, f.MaxCars AS MaxCars#(lf)FROM dbo.FactStationHour f JOIN dbo.SourceSet ss ON ss.SetKey=1 JOIN dbo.FactStationSnapshot d ON d.StationKey=f.StationKey AND d.StationVersion=ss.StationVersion#(lf)LEFT JOIN dbo.DimCommune c ON c.CommuneKey=f.CommuneKey#(lf)LEFT JOIN dbo.DimProvince p ON p.ProvinceKey=c.ProvinceKey#(lf)WHERE f.ProfileKey=(SELECT t.ProfileKey FROM dbo.TelemetryProfile t JOIN dbo.SourceSet s ON s.SetKey=1 AND s.StationVersion=t.StationVersion AND s.TelemetryVersion=t.TelemetryVersion WHERE t.CapSeconds=900 AND t.RuleHash=0x09fa4181f6a62037aa9f19de11cd9c422babb71073efdc743ca1cca195a792ea)#(lf)OPTION (MAXDOP 1, MAX_GRANT_PERCENT=0.5)", [CommandTimeout=#duration(0,0,10,0)])
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,60 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "c4bb60116924aeb8dca2",
+  "position": {
+    "x": 630,
+    "y": 10,
+    "width": 624,
+    "height": 134,
+    "z": 509,
+    "tabOrder": 509
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Đường vùng thiếu phủ"
+                    }
+                  },
+                  "Property": "Số ô thiếu đường"
+                }
+              },
+              "queryRef": "Đường vùng thiếu phủ.Số ô thiếu đường",
+              "nativeQueryRef": "Số ô thiếu đường"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Ô ngoài 3 km có dân số đã biết nhưng thiếu bản ghi đường'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

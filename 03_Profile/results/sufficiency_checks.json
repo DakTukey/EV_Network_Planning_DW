@@ -1,0 +1,139 @@
+{
+  "checked_at": "2026-11-16T02:34:51.414831+07:00",
+  "runtime": {
+    "python": "3.12.10",
+    "pandas": "3.0.3",
+    "numpy": "2.5.4",
+    "h3": "4.5.0"
+  },
+  "stations": {
+    "rows": 19507,
+    "duplicate_id": 0,
+    "source_supply": 19181,
+    "car_supply_finite_coordinates": 19017,
+    "car_status": {
+      "OPERATIONAL": 15854,
+      "MAINTENANCE": 3163
+    },
+    "car_suspect_coordinate_flag": 164,
+    "pilot_baseline_operational_car_without_suspect": 15739,
+    "car_missing_admin": 0,
+    "car_provinces": 34,
+    "pilot_baseline_provinces": 34,
+    "invalid_car_h3": 0,
+    "car_coordinate_h3_mismatches": 0
+  },
+  "population": {
+    "rows": 303319,
+    "duplicate_h3": 0,
+    "null_pop": 0,
+    "nonfinite_pop": 0,
+    "negative_pop": 0,
+    "invalid_h3": 0,
+    "total": 101300081.00129296,
+    "cells_without_bridge": 234,
+    "population_without_bridge": 1959.5744764953852,
+    "population_allocated_to_admin": 101298121.42681646,
+    "cells_outside_demand": 23,
+    "population_outside_demand": 109.62676629424095,
+    "max_difference_from_demand_on_shared_cells": 0.0,
+    "bridge_cells_without_population_record": 11523
+  },
+  "administration": {
+    "communes": 3321,
+    "provinces": 34,
+    "duplicate_commune": 0,
+    "invalid_geometry": 0,
+    "empty_geometry": 0,
+    "bridge_rows": 395276,
+    "duplicate_bridge_pairs": 0,
+    "unknown_bridge_commune": 0,
+    "invalid_weights": 0,
+    "max_weight_sum_drift": 2.220446049250313e-16,
+    "communes_without_bridge": [
+      {
+        "maxa": "20333",
+        "tenxa": "Đặc khu Hoàng Sa",
+        "tentinh": "Thành phố Đà Nẵng"
+      }
+    ]
+  },
+  "roads": {
+    "rows": 255052,
+    "duplicate_h3": 0,
+    "length_columns": [
+      "m_MOTORWAY",
+      "m_TRUNK",
+      "m_PRIMARY",
+      "m_SECONDARY",
+      "m_TERTIARY",
+      "m_LOCAL",
+      "m_SERVICE",
+      "m_TRACK",
+      "m_OTHER"
+    ],
+    "negative_length_entries": 0,
+    "population_cells_with_road_record": 236447,
+    "population_without_road_record": 1413267.0607334692,
+    "note": "Missing road rows are not proof of no road. Aggregated H3 roads do not establish routing/travel time."
+  },
+  "candidates": {
+    "rows": 16686,
+    "duplicate_id": 0,
+    "existing": 12827,
+    "new": 3859,
+    "new_synthetic": 919,
+    "new_non_synthetic": 2940,
+    "new_anchor_types": {
+      "fuel": 1786,
+      "gapfill_synthetic": 919,
+      "market": 403,
+      "parking": 292,
+      "dept_store": 191,
+      "supermarket": 165,
+      "apartment": 91,
+      "mall": 12
+    },
+    "new_invalid_coordinates": 0,
+    "new_duplicate_h3": 0,
+    "new_invalid_h3": 0,
+    "new_h3_coordinate_mismatch": 0,
+    "new_unknown_province": 0,
+    "new_outside_demand": 0,
+    "new_buildable": {
+      "True": 3859
+    },
+    "new_road_access_tier": {
+      "DIRECT": 3859
+    }
+  },
+  "pilot": {
+    "aoi_code": "48",
+    "aoi_name": "Thành phố Đà Nẵng",
+    "known_population_cells": 8220,
+    "baseline_station_count_nationwide": 15739,
+    "candidate_count": 91,
+    "baseline": [
+      {
+        "radius_km": 1,
+        "population": 2789980.6056756047,
+        "covered": 1720241.4464805447,
+        "coverage_rate": 0.6165782812185469
+      },
+      {
+        "radius_km": 3,
+        "population": 2789980.6056756047,
+        "covered": 2457901.4997591167,
+        "coverage_rate": 0.880974403463255
+      },
+      {
+        "radius_km": 5,
+        "population": 2789980.6056756047,
+        "covered": 2621417.8165662894,
+        "coverage_rate": 0.9395828097276335
+      }
+    ],
+    "aoi_bridge_cells_without_population_record": 413,
+    "note": "Feasibility test, not final siting recommendation or validation of physical access. Population denominator only includes matched 2025 records; absent cells need raster verification. All non-synthetic new candidates carrying this province label in the source; no physical site validation."
+  }
+}

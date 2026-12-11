@@ -1,0 +1,37 @@
+﻿matinh,tentinh,classification,distinct_cells
+01,Thành phố Hà Nội,NODATA_ONLY,39
+04,Tỉnh Cao Bằng,NODATA_ONLY,421
+08,Tỉnh Tuyên Quang,NODATA_ONLY,331
+11,Tỉnh Điện Biên,NODATA_ONLY,378
+12,Tỉnh Lai Châu,NODATA_ONLY,526
+14,Tỉnh Sơn La,NODATA_ONLY,562
+15,Tỉnh Lào Cai,NODATA_ONLY,452
+19,Tỉnh Thái Nguyên,NODATA_ONLY,221
+20,Tỉnh Lạng Sơn,NODATA_ONLY,551
+22,Tỉnh Quảng Ninh,NODATA_ONLY,433
+24,Tỉnh Bắc Ninh,NODATA_ONLY,118
+25,Tỉnh Phú Thọ,NODATA_ONLY,179
+31,Thành phố Hải Phòng,NODATA_ONLY,34
+33,Tỉnh Hưng Yên,NODATA_ONLY,4
+37,Tỉnh Ninh Bình,NODATA_ONLY,24
+38,Tỉnh Thanh Hóa,NODATA_ONLY,292
+40,Tỉnh Nghệ An,NODATA_ONLY,466
+42,Tỉnh Hà Tĩnh,NODATA_ONLY,213
+44,Tỉnh Quảng Trị,NODATA_ONLY,1169
+46,Thành phố Huế,NODATA_ONLY,307
+48,Thành phố Đà Nẵng,NODATA_ONLY,413
+51,Tỉnh Quảng Ngãi,NODATA_ONLY,915
+52,Tỉnh Gia Lai,NODATA_ONLY,894
+56,Tỉnh Khánh Hòa,NODATA_ONLY,186
+56,Tỉnh Khánh Hòa,OUTSIDE_RASTER,7
+66,Tỉnh Đắk Lắk,NODATA_ONLY,1018
+68,Tỉnh Lâm Đồng,NODATA_ONLY,791
+75,Tỉnh Đồng Nai,NODATA_ONLY,380
+79,Thành phố Hồ Chí Minh,NODATA_ONLY,104
+80,Tỉnh Tây Ninh,NODATA_ONLY,181
+82,Tỉnh Đồng Tháp,NODATA_ONLY,20
+86,Tỉnh Vĩnh Long,NODATA_ONLY,4
+91,Tỉnh An Giang,NODATA_ONLY,103
+91,Tỉnh An Giang,ZERO_WITH_NODATA,12
+92,Thành phố Cần Thơ,NODATA_ONLY,10
+96,Tỉnh Cà Mau,NODATA_ONLY,25

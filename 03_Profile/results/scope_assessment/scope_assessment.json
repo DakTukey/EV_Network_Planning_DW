@@ -1,0 +1,32 @@
+{
+  "checked_at": "2026-11-16T08:38:00.483692+07:00",
+  "provinces": 34,
+  "known_population_cells_national": 303085,
+  "baseline_stations_national": 15739,
+  "non_synthetic_candidates": 2940,
+  "candidates_inside_labelled_province": 2931,
+  "candidates_outside_labelled_province": 9,
+  "unique_bridge_cells_without_population": 11523,
+  "province_unknown_cell_share_min": 0.0005519525320822409,
+  "province_unknown_cell_share_max": 0.14138848572810836,
+  "min_candidates_per_province": 11,
+  "max_candidates_per_province": 356,
+  "provinces_with_positive_gain_candidates_3km": 34,
+  "provinces_with_P_strictly_better_than_B1_3km": 34,
+  "provinces_with_same_P_and_B1_candidate_3km": 0,
+  "brute_force_station_pairs": 4770254815,
+  "indexed_station_pairs": 1864784,
+  "candidate_pairs_within_5km_before_province_clip": 257702,
+  "candidate_rows_exported": 8793,
+  "coverage_compute_seconds": 5.815472599999339,
+  "all_spatial_compute_seconds": 12.93024379999406,
+  "total_script_seconds": 51.96862459999829,
+  "danang_agreement_max_population_difference": 9.094947017729282e-13,
+  "limits": [
+    "National missing-population raster verification not performed here; only per-province missing-record diagnostics.",
+    "Coverage fractions refer only to known population allocated via source area weights.",
+    "Only main operational-clean baseline benchmarked nationally; installed/suspect sensitivity remains Da Nang evidence.",
+    "B1/P comparison is an explanatory check; P maximizes the same metric and is not proof of algorithmic novelty.",
+    "Runtime is for this in-memory computation on this machine, not a database/SSAS/Power BI benchmark."
+  ]
+}

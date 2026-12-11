@@ -1,0 +1,59 @@
+table 'Bao phủ xã'
+	lineageTag: 11a9f345-9404-43c2-b76a-7f1bb7964e01
+
+	measure 'Dân cư ngoài 3 km' = SUM('Bao phủ xã'[Dân số ngoài bán kính])
+		formatString: #,0
+		lineageTag: 7eef82a7-fe88-4325-8c21-e39ccdb9cf07
+
+	measure 'Ô dân số chưa xác định' = SUM('Bao phủ xã'[Ô thiếu dân số])
+		formatString: #,0
+		lineageTag: 36e12cf1-3839-4fcf-97f7-efe00e9f85ec
+
+	column Tỉnh
+		dataType: string
+		lineageTag: a9a338cc-c9b5-41ef-8444-cd39552968b3
+		summarizeBy: none
+		sourceColumn: ProvinceName
+
+	column Xã
+		dataType: string
+		lineageTag: bd459fbb-b07e-453d-a996-9c6293c64df6
+		summarizeBy: none
+		sourceColumn: CommuneName
+
+	column 'Mã xã'
+		dataType: string
+		lineageTag: 998be30c-0132-43a8-b604-faa4b1aa7b27
+		summarizeBy: none
+		sourceColumn: CommuneCode
+
+	column 'Dân số đã biết'
+		dataType: double
+		lineageTag: b9c60b57-5ca7-445c-a2b7-8a14d90175ef
+		summarizeBy: none
+		sourceColumn: KnownPopulation
+
+	column 'Dân số ngoài bán kính'
+		dataType: double
+		lineageTag: 6c49dbc2-31a9-46aa-b364-e80f1e5dfafe
+		summarizeBy: none
+		sourceColumn: UncoveredPopulation
+
+	column 'Ô thiếu dân số'
+		dataType: int64
+		lineageTag: 36118e72-f707-4302-9783-024ced65a59b
+		summarizeBy: none
+		sourceColumn: MissingCells
+
+	column 'Số ô'
+		dataType: int64
+		lineageTag: 8a1c7341-d4cc-46b6-90ab-a318809fa05d
+		summarizeBy: none
+		sourceColumn: CellCount
+
+	partition 'Bao phủ xã' = m
+		mode: import
+		source = Odbc.Query("dsn=EVPlanningDW_Local", "SELECT p.ProvinceName,a.CommuneName,a.CommuneCode,SUM(c.PopulationAllocated) AS KnownPopulation,#(lf)SUM(c.UncoveredPopulation) AS UncoveredPopulation,#(lf)SUM(CASE WHEN c.CellKey IS NOT NULL AND c.PopulationAllocated IS NULL THEN 1 ELSE 0 END) AS MissingCells,COUNT_BIG(c.CellKey) AS CellCount#(lf)FROM dbo.DimCommune a JOIN dbo.DimProvince p ON p.ProvinceKey=a.ProvinceKey#(lf)JOIN dbo.SourceSet s ON s.SetKey=1 AND s.AdminVersion=p.AdminVersion#(lf)JOIN dbo.AnalysisRun r ON r.SetKey=s.SetKey AND r.Status='PUBLISHED' AND r.RuleHash=0x2bea5f0dd149545ea9c8131363485c6903469f9ac1bac4a2506f8af7a39d49fa#(lf)JOIN dbo.DimScenario z ON z.ScenarioKey=r.ScenarioKey AND z.Baseline='OPERATIONAL_CLEAN' AND z.RadiusKm=3#(lf)LEFT JOIN dbo.FactCellCoverage c ON c.CommuneKey=a.CommuneKey AND c.RunKey=r.RunKey#(lf)GROUP BY p.ProvinceName,a.CommuneName,a.CommuneCode OPTION (MAXDOP 1, MAX_GRANT_PERCENT=0.5)", [CommandTimeout=#duration(0,0,10,0)])
+
+	annotation PBI_ResultType = Table
+
