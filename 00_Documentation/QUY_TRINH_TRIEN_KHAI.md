@@ -2,7 +2,7 @@
 
 Ngày thống nhất quy trình: 16/11/2026 (Asia/Saigon).
 
-Ngày đối chiếu trạng thái và cập nhật gần nhất: 12/12/2026.
+Ngày đối chiếu trạng thái và cập nhật gần nhất: 15/12/2026.
 
 Tên đề tài: **Xây dựng kho dữ liệu hỗ trợ phân tích độ bao phủ và định hướng phát triển mạng lưới trạm sạc xe điện.**
 
@@ -149,6 +149,40 @@ Bàn giao mã, cấu hình phụ thuộc, hồ sơ nguồn, mapping, sơ đồ, 
 Bố cục 5 chương là đề xuất cho nội dung thực tế của dự án, chưa phải quy định bắt buộc của giảng viên. Viết và lưu bằng chứng từ đầu, không đợi bước 8 mới viết báo cáo.
 
 ## 5. Trạng thái thực tế và việc tiếp theo
+
+**Bước 8, kiểm tra tình trạng bàn giao ngày 15/12/2026.** Bản báo cáo 46 trang đang chờ nhóm xác nhận Bảng I. Đã kiểm tra hai tài liệu vấn đáp và phát hiện số bảng Dim ghi lần lượt 5 và 9, trong khi [DDL](../05_SQL/03_Warehouse.sql) có 10. [Kết quả ứng viên](../03_Profile/results/step2_v2/candidate_gains.csv) có 2.935 mã riêng biệt sau lọc từ 16.686 điểm nguồn, không có mã `CAND_DNA_01`. Cần sửa ví dụ, phân biệt hai phạm vi và điều chỉnh kịch bản từ bốn vai về ba. Chưa thấy slide hay gói nộp trong thư mục dự án. Đã có hướng dẫn riêng cho Power BI và SSAS, còn thiếu hướng dẫn chạy toàn bộ và bằng chứng thử trên máy khác. Tiếp tục theo [kế hoạch bước 8](KE_HOACH_BUOC_8.md).
+
+**Bước 8, cập nhật báo cáo ngày 15/12/2026.** Đã lưu [Word](../10_Report/BAO_CAO_TRAM_SAC_CAP_NHAT_2026-12-15.docx) và [PDF 46 trang](../10_Report/BAO_CAO_TRAM_SAC_CAP_NHAT_2026-12-15.pdf) để nhóm rà soát, giữ nguyên bản ngày 25/11. Đã cập nhật năm chương, kết luận, phụ lục và 9 ảnh Power BI. Đã kiểm tra 35 giá trị MDX, 103 cột của 21 bảng và 93 liên kết nội bộ. Lệnh xuất PDF của Word bị treo nên đã tạo PDF từ bố cục từng trang do Word cung cấp. [Biên bản kiểm tra](../09_Validation/KIEM_TRA_BAO_CAO_2026-12-15.md) ghi kết quả đối chiếu và phạm vi đã thử.
+
+Việc tiếp theo với báo cáo là đợi nhóm xác nhận phân công tại trang 3 rồi cập nhật Bảng I, mục lục, danh mục và PDF trước khi nộp. Phần còn lại của bước 8 gồm hướng dẫn chạy, slide, vấn đáp, kiểm thử demo và gói bàn giao trên máy khác. Chưa nghiệm thu toàn bộ dự án.
+
+**Bước 8, kế hoạch ban đầu cho báo cáo ngày 15/12/2026.** Đã kiểm kê bản Word hiện hành và PDF 44 trang, xác định 9 ảnh Power BI trong 15 ảnh nhúng và lập [kế hoạch sửa theo chương, hình và trang](../10_Report/KE_HOACH_HOAN_THIEN_BAO_CAO.md). Nhóm sẽ xác nhận phân công sau. Tại thời điểm lập kế hoạch, bản cập nhật chưa được tạo.
+
+Việc tiếp theo là tạo bản Word rà soát, cập nhật chương 5 trước, đặc biệt Hình 5.5a từ 1 km sang 3 km và phân tích ba bán kính ở Hình 5.5b. Sau đó cập nhật minh chứng triển khai và phụ lục, kiểm các chương còn lại và xuất bản rà soát. Phần phân công chờ xác nhận trước khi chốt bản nộp. Slide và vấn đáp thực hiện sau phần báo cáo.
+
+**Bước 8, lập kế hoạch ngày 15/12/2026.** Đã lập [kế hoạch nghiệm thu và bàn giao](KE_HOACH_BUOC_8.md) theo bốn buổi dự kiến cho ba thành viên. Đã kiểm lại SHA-256 của PBIX trùng với bản cải tiến. Thư mục `10_Report/` còn hai cặp Word/PDF, bản hiện hành có trước lần đổi giao diện. Chưa thấy slide bảo vệ trong dự án. Tài liệu vấn đáp còn sai số thành viên, số bảng Dim và ví dụ ứng viên. Chưa nghiệm thu hoặc bàn giao.
+
+Việc tiếp theo là xác nhận phân công thực tế, cập nhật ảnh và chú thích Power BI trong bản Word hiện hành, đồng thời chuẩn bị hướng dẫn chạy. Sau đó xuất lại PDF, hoàn thiện slide, sửa vấn đáp, kiểm demo trên máy trình bày và thử gói giải nén. Lịch và vai trò trong kế hoạch là đề xuất, chưa phải phân công được nhóm xác nhận.
+
+**Bước 7, cải tiến Power BI ngày 15/12/2026.** Dùng [EVPlanning.pbix](../08_Dashboard/EVPlanning.pbix) để trình bày và [EVPlanning.pbip](../08_Dashboard/EVPlanning.pbip) để chỉnh sửa. Cả hai mở ở trang 04, bao phủ toàn quốc 3 km. Trang 07 mặc định chọn riêng An Giang và 3 km với trạm hoạt động đã lọc. Đã thống nhất bố cục, tiêu đề, bảng, màu, thẻ chỉ số, bộ lọc và thứ tự 9 trang. Trang 05 ghi rõ lượt ô–xã thiếu dân số. Trang 09 có thêm biểu đồ so sánh mức tăng lớn nhất theo bán kính. Giữ nguyên mô hình và 10 truy vấn nguồn.
+
+- Đã kiểm tra [ảnh 9 trang](../09_Validation/PowerBI_2026-12-15/Tong_quan.png) từ Desktop. Mở lại PBIX xuất từ PBIP, kiểm tra CRC, khớp 83 tệp JSON định nghĩa báo cáo, 71 visual. [Kết quả DAX](../09_Validation/POWERBI_CAI_TIEN_2026-12-15.json) khớp các phép thử trước và cho mức tăng cao nhất tại An Giang lần lượt khoảng 11.648, 24.345 và 28.276 người ở 1, 3, 5 km. Đã cập nhật [hướng dẫn](../08_Dashboard/HUONG_DAN_SU_DUNG_DASHBOARD_EVPLANNING.md) và [kịch bản demo](../08_Dashboard/HUONG_DAN_THUYET_TRINH_POWERBI_CHO_BAN.md).
+- Tiếp theo ở bước 8, kiểm tra bản đồ và Refresh trên máy trình bày nếu cần nạp lại kho, cập nhật ảnh trong báo cáo và slide. Chưa thử mọi tổ hợp bộ lọc. Các ghi nhận 1 km, thứ tự trang khác nhau và 51 visual bên dưới áp dụng cho [bản trước cải tiến](../09_Validation/EVPlanning_truoc_cai_tien_2026-12-15.zip).
+
+
+**Bước 7, kiểm tra Power BI ngày 15/12/2026.** [Kết quả đối soát PBIX với SQL và PBIP](../09_Validation/POWERBI_DOI_SOAT_2026-12-15.json) ghi nhận 2.656.404 dòng trong 10 bảng. Không thiếu hoặc thừa dòng theo khóa, không có số liệu lệch quá ngưỡng. Có 20 tên trạm chỉ khác chữ hoa và chữ thường. Hai bản khớp 21 công thức DAX, 10 truy vấn Import và cấu hình 51 visual trên 9 trang. Thứ tự và trang mở đầu khác nhau. Tỷ lệ phủ toàn quốc ở 3 km là 81,75%. Đã cập nhật DSN bằng `-PrepareOnly` sau lỗi 08001 do LocalDB đổi địa chỉ. Giữ nguyên PBIX và PBIP.
+
+- Khi demo **So sánh B0, B1 và P**, chọn riêng An Giang và **3 km · Trạm hoạt động đã lọc** để khớp báo cáo. P tăng khoảng 24.345 người ở 3 km, so với 11.648 ở 1 km đang lưu. Biểu đồ có thể trống khi chọn nhiều kịch bản cùng lúc.
+- Cần ghi rõ đơn vị của tổng **Ô dân số chưa xác định**. An Giang có 123 lượt ô–xã thuộc 115 ô H3 riêng biệt. Toàn quốc có 13.812 lượt thuộc 11.523 ô. Trước buổi demo, mở [Mo_bao_cao.cmd](../08_Dashboard/Mo_bao_cao.cmd) để cập nhật kết nối, thử Refresh trong Desktop và kiểm tương tác bản đồ trên máy trình bày. Lần kiểm này chạy trực tiếp các truy vấn nguồn và DAX trên bản sao.
+
+**Bước 6 và bước 8, kiểm tra trước bảo vệ ngày 15/12/2026.** Đã chạy được SSIS bằng F5, Power BI, SQL và MDX trên máy đã kiểm. Theo ưu tiên của nhóm, dùng [báo cáo hiện hành](../10_Report/BAO_CAO_TRAM_SAC_VIET_LAI.pdf) làm căn cứ cho demo và nghiệm thu. Đề cương ban đầu chỉ dùng để truy vết. Chưa chốt bàn giao. Xem [biên bản kiểm tra và kịch bản demo](../09_Validation/KIEM_TRA_BAO_VE_2026-12-15.md).
+
+- Đã kiểm lại SHA-256 của 77 tệp nguồn và 19 tệp bằng chứng. LocalDB có batch 2 READY, 9 run PUBLISHED. Đối chiếu trực tiếp với CSV v2 khớp 306 dòng bao phủ, 26.415 dòng ứng viên và 918 dòng so sánh. Bản sao CubeSource khớp 918 dòng. Ba truy vấn trên Cube Planning [khớp SQL 35/35 giá trị](../09_Validation/MDX_2026-12-15.json).
+- Đã khởi động LocalDB, dùng chế độ PrepareOnly cập nhật DSN dự án đang trỏ tới địa chỉ cũ, chạy được 10 truy vấn nguồn và kiểm tra DAX trên bản sao PBIX bằng Power BI Desktop. Trang so sánh lưu ở 1 km. Để khớp báo cáo, chọn An Giang, trạm hoạt động đã lọc, 3 km. P tăng khoảng 24.345 người, B1 tăng 0. Chưa thử lại toàn bộ thao tác bản đồ hay Refresh trong Desktop.
+- Đã thêm [lối mở SSIS](../06_SSIS/Mo_SSIS.cmd) kiểm tra Visual Studio 2026, thư viện Execute Process, Python và LocalDB. [Hai lần F5](../09_Validation/BIEN_BAN_BUOC_6.md) thành công sau 45 và 27 giây, lần thứ hai sau Rebuild Solution. Cả hai kiểm được 234 ô, hoàn thành 5 tác vụ Python và kết thúc với mã 0. [Kết quả](../09_Validation/BUOC_6_KET_QUA.json) giữ nguyên sáu tổng fact và chín RunKey 1–9 của batch 2. Phù hợp mục 4.2 về chạy lại cùng snapshot. Chưa thử nạp từ kho trống. DTExec 17 độc lập của SQL Server vẫn thiếu thư viện Execute Process trên máy này.
+- Tiếp theo, chốt phân công ba người, cập nhật danh mục và xuất lại báo cáo, chuẩn bị slide, sửa tài liệu vấn đáp và kiểm tra gói bàn giao.
+
+### Lịch sử các lần kiểm tra trước ngày 15/12/2026
 
 **Bước 8, đánh giá tổng thể dự án ngày 12/12/2026.** Rà soát chỉ đọc toàn bộ hồ sơ và sản phẩm trong `EV_Network_Planning_DW/` cùng đề cương ban đầu `DCCT_EV_Charging.pdf` (lần kiểm này không chạy lại SQL/SSIS/SSAS trong sandbox). Bước 1–7 đã có bằng chứng hoàn chỉnh và đối soát khớp xuyên suốt từ nguồn v2 → SQL (`EVPlanning_Staging` 11 bảng, `EVPlanning_DW` 21 bảng, 4 view, 0 lỗi FK) → SSAS (`EVPlanning_OLAP`/`Planning`, 918 dòng, 35 giá trị MDX khớp SQL) → Power BI (9 trang, 10 bảng Import). Bước 8 đã có báo cáo 44 trang (`10_Report/BAO_CAO_TRAM_SAC_VIET_LAI.docx` và `.pdf`), song còn bốn nhóm việc cần khóa sổ trước khi nộp và bảo vệ: (1) xóa nhãn nháp `PHÂN CÔNG NHIỆM VỤ DỰ KIẾN` / lời nhắc xác nhận trong báo cáo sau khi nhóm chốt phân công và xuất lại PDF (cân nhắc bổ sung ảnh Data Flow Designer và cây Cube SSMS nếu cần bám sát bài mẫu); (2) chuẩn hóa các điểm lệch thuật ngữ/con số trong bộ tài liệu hỗ trợ thuyết trình và vấn đáp (`BO_CAU_HOI_VA_TRA_LOI_VAN_DAP.md` còn ghi 16.686 ứng viên, 5 Dim và ví dụ mã giả định `CAND_DNA_01`; `KICH_BAN_VAN_DAP_THEO_THOI_GIAN.md` chia vai 4 thành viên thay vì 3 thành viên thực tế và ghi 9 Dim; `HUONG_DAN_THUYET_TRINH_POWERBI_CHO_BAN.md` và `HUONG_DAN_SU_DUNG_DASHBOARD_EVPLANNING.md` còn gọi `P` là "thuật toán tham lam tối ưu của nhóm" và mô hình Star Schema thay vì Fact Constellation / quy tắc chọn 1 trạm); (3) tạo bộ slide thuyết trình bảo vệ (`.pptx`, hiện chưa có trong dự án) và cập nhật các dòng trạng thái cũ trong `EV_Network_Planning_DW/README.md`; (4) đóng gói hướng dẫn môi trường/thư viện Python (hiện tham chiếu `tmp/step2_libs`, `tmp/hf_audit_libs`) để đảm bảo tái lập khi bàn giao.
 

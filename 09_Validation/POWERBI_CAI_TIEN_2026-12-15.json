@@ -1,0 +1,159 @@
+{
+  "date": "2026-12-15",
+  "file": "08_Dashboard/EVPlanning.pbix",
+  "sha256": "c1d011fde82dc8aeb92378add878c4302dbb846276dbfefe13892e192c93c5ce",
+  "previousSha256": "71e0314b49fcbfbcfb4ab8847612250deee0ef28e25000f7818becc1fa5d1b94",
+  "crcOK": true,
+  "pages": 9,
+  "visuals": 71,
+  "matchingReportJsonFiles": 83,
+  "openPage": "04",
+  "methodDefault": "Tỉnh An Giang · 3 km · Trạm hoạt động đã lọc",
+  "checks": "Đã mở lại PBIX do Desktop lưu. Kết quả DAX khớp PBIP và các phép thử cũ. Kiểm tra hình ảnh 9 trang trong Desktop. Chưa kiểm Refresh trực tiếp hoặc mọi tương tác bộ lọc.",
+  "results": [
+    {
+      "[Stations]": 19017,
+      "[DistinctStations]": 19017,
+      "[ActivityStations]": 18818,
+      "[Samples]": 18038335,
+      "[Mean]": 1.008792682741704,
+      "[Known]": 101298121.42681645,
+      "[Covered]": 82807086.55998373,
+      "[Outside]": 18491034.86683272,
+      "[Rate]": 0.8174592518954885,
+      "[MissingParts]": 13812,
+      "[MissingH3]": 11523,
+      "[MissingPartsAG]": 123,
+      "[MissingH3AG]": 115,
+      "[RoadKmAG]": 7418.5395384589465,
+      "[MissingRoadAG]": 3047,
+      "[RoadKmAllBlank]": true,
+      "[Candidates]": 2935,
+      "[ConflictingRadiusBlank]": true
+    },
+    {
+      "So sánh[Bán kính]": 1,
+      "So sánh[Mã phương án]": "B0",
+      "[Point]": null,
+      "[Gain]": 0,
+      "[Rate]": 0.3329586369130819
+    },
+    {
+      "So sánh[Bán kính]": 1,
+      "So sánh[Mã phương án]": "B1",
+      "[Point]": "cand-vietnam-11375",
+      "[Gain]": 0,
+      "[Rate]": 0.3329586369130819
+    },
+    {
+      "So sánh[Bán kính]": 1,
+      "So sánh[Mã phương án]": "P",
+      "[Point]": "cand-vietnam-11282",
+      "[Gain]": 11647.560485571623,
+      "[Rate]": 0.33670021476661344
+    },
+    {
+      "So sánh[Bán kính]": 3,
+      "So sánh[Mã phương án]": "B0",
+      "[Point]": null,
+      "[Gain]": 0,
+      "[Rate]": 0.6293865663437909
+    },
+    {
+      "So sánh[Bán kính]": 3,
+      "So sánh[Mã phương án]": "B1",
+      "[Point]": "cand-vietnam-11356",
+      "[Gain]": 0,
+      "[Rate]": 0.6293865663437909
+    },
+    {
+      "So sánh[Bán kính]": 3,
+      "So sánh[Mã phương án]": "P",
+      "[Point]": "cand-vietnam-09763",
+      "[Gain]": 24345.339371654976,
+      "[Rate]": 0.6372070865928618
+    },
+    {
+      "So sánh[Bán kính]": 5,
+      "So sánh[Mã phương án]": "B0",
+      "[Point]": null,
+      "[Gain]": 0,
+      "[Rate]": 0.8085765289987458
+    },
+    {
+      "So sánh[Bán kính]": 5,
+      "So sánh[Mã phương án]": "B1",
+      "[Point]": "cand-vietnam-10492",
+      "[Gain]": 0,
+      "[Rate]": 0.8085765289987458
+    },
+    {
+      "So sánh[Bán kính]": 5,
+      "So sánh[Mã phương án]": "P",
+      "[Point]": "cand-vietnam-11332",
+      "[Gain]": 28275.605178944763,
+      "[Rate]": 0.8176595793305123
+    },
+    {
+      "[BadSum]": 0,
+      "[BadRate]": 0,
+      "[BadCommune]": 0
+    },
+    {
+      "Hoạt động[Giờ]": 23,
+      "[Average]": 1.4958621498725262,
+      "[Samples]": 885295
+    },
+    {
+      "So sánh[Tỉnh]": "Tỉnh An Giang",
+      "[Outside]": 1153722.4546060676,
+      "[Rate]": 0.6293865663437909
+    },
+    {
+      "So sánh[Tỉnh]": "Tỉnh Gia Lai",
+      "[Outside]": 1204554.8645291736,
+      "[Rate]": 0.6124955748888636
+    },
+    {
+      "Hạ tầng[Trạng thái trạm]": "MAINTENANCE",
+      "[Count]": 3163
+    },
+    {
+      "Hạ tầng[Trạng thái trạm]": "OPERATIONAL",
+      "[Count]": 15854
+    },
+    {
+      "[WrongRankChoices]": 0
+    },
+    {
+      "Ứng viên[Bán kính]": 1,
+      "[Best]": 11647.560485571625
+    },
+    {
+      "Ứng viên[Bán kính]": 3,
+      "[Best]": 24345.33937165498
+    },
+    {
+      "Ứng viên[Bán kính]": 5,
+      "[Best]": 28275.60517894477
+    },
+    {
+      "[StationAG]": 390,
+      "[ComparisonRows]": 918,
+      "[CandidateRows]": 26415,
+      "[Cells]": 395276,
+      "[Activity]": 2211042
+    }
+  ],
+  "queries": [
+    "EVALUATE ROW(\"Stations\", [Số trạm],\"DistinctStations\",DISTINCTCOUNT('Vị trí trạm'[Mã trạm]),\"ActivityStations\",[Số trạm có quan sát],\"Samples\",[Số mẫu quan sát],\"Mean\",[Xe đang sạc bình quân],\"Known\",[Dân số có dữ liệu],\"Covered\",[Dân số trong 3 km],\"Outside\",[Dân số ngoài 3 km],\"Rate\",[Tỷ lệ trong 3 km],\"MissingParts\",[Ô dân số chưa xác định],\"MissingH3\",CALCULATE(DISTINCTCOUNT('Ô bao phủ'[Ô H3]),'Ô bao phủ'[Dữ liệu dân số]=\"Chưa biết\"),\"MissingPartsAG\",CALCULATE([Ô dân số chưa xác định],'Địa phương'[Tỉnh]=\"Tỉnh An Giang\"),\"MissingH3AG\",CALCULATE(DISTINCTCOUNT('Ô bao phủ'[Ô H3]),'Ô bao phủ'[Dữ liệu dân số]=\"Chưa biết\",'Ô bao phủ'[Tỉnh]=\"Tỉnh An Giang\"),\"RoadKmAG\",CALCULATE([Chiều dài đường (km)],'Địa phương'[Tỉnh]=\"Tỉnh An Giang\"),\"MissingRoadAG\",CALCULATE([Số ô thiếu đường],'Địa phương'[Tỉnh]=\"Tỉnh An Giang\"),\"RoadKmAllBlank\",ISBLANK([Chiều dài đường (km)]),\"Candidates\",DISTINCTCOUNT('Ứng viên'[Ứng viên]),\"ConflictingRadiusBlank\",CALCULATE(ISBLANK([Tăng thêm theo phương án]),'So sánh'[Tỉnh]=\"Tỉnh An Giang\",'So sánh'[Mã phương án]=\"P\",'So sánh'[Tập trạm]=\"OPERATIONAL_CLEAN\"))",
+    "EVALUATE SUMMARIZECOLUMNS('So sánh'[Bán kính], 'So sánh'[Mã phương án],TREATAS({\"Tỉnh An Giang\"},'So sánh'[Tỉnh]),TREATAS({\"OPERATIONAL_CLEAN\"},'So sánh'[Tập trạm]),\"Point\",SELECTEDVALUE('So sánh'[Ứng viên]),\"Gain\",[Tăng thêm theo phương án],\"Rate\",[Bao phủ sau phương án]) ORDER BY 'So sánh'[Bán kính],'So sánh'[Mã phương án]",
+    "EVALUATE ROW(\"BadSum\",COALESCE(COUNTROWS(FILTER('Ứng viên',ABS([Dân số quanh điểm]-[Dân số tăng thêm]-[Dân số trùng])>0.00001)),0),\"BadRate\",COALESCE(COUNTROWS(FILTER('So sánh',[Dân số đã biết]>0 && ABS([Tỷ lệ sau]-DIVIDE([Đã bao phủ]+[Tăng thêm],[Dân số đã biết]))>0.000000001)),0),\"BadCommune\",SUMX(VALUES('So sánh'[Tỉnh]),VAR p='So sánh'[Tỉnh] VAR a=CALCULATE([Dân số ngoài bán kính]) VAR b=CALCULATE([Dân cư ngoài 3 km],TREATAS({p},'Địa phương'[Tỉnh])) RETURN IF(ABS(a-b)>0.00001,1,0)))",
+    "EVALUATE TOPN(1,SUMMARIZECOLUMNS('Hoạt động'[Giờ],\"Average\",[Xe đang sạc bình quân],\"Samples\",[Số mẫu quan sát]),[Average],DESC)",
+    "EVALUATE TOPN(2,SUMMARIZECOLUMNS('So sánh'[Tỉnh],\"Outside\",[Dân số ngoài bán kính],\"Rate\",[Tỷ lệ bao phủ hiện trạng]),[Outside],DESC)",
+    "EVALUATE SUMMARIZECOLUMNS('Hạ tầng'[Trạng thái trạm],\"Count\",[Số trạm])",
+    "EVALUATE ROW(\"WrongRankChoices\",COALESCE(COUNTROWS(FILTER('So sánh',VAR p=[Tỉnh] VAR b=[Tập trạm] VAR r=[Bán kính] VAR c=[Ứng viên] VAR m=[Mã phương án] VAR k=IF(m=\"B1\",LOOKUPVALUE('Ứng viên'[Hạng B1],'Ứng viên'[Tỉnh],p,'Ứng viên'[Tập trạm],b,'Ứng viên'[Bán kính],r,'Ứng viên'[Ứng viên],c),LOOKUPVALUE('Ứng viên'[Hạng P],'Ứng viên'[Tỉnh],p,'Ứng viên'[Tập trạm],b,'Ứng viên'[Bán kính],r,'Ứng viên'[Ứng viên],c)) RETURN m<>\"B0\" && NOT ISBLANK(c) && k<>1)),0))",
+    "EVALUATE SUMMARIZECOLUMNS('Ứng viên'[Bán kính],TREATAS({\"Tỉnh An Giang\"},'Ứng viên'[Tỉnh]),TREATAS({\"OPERATIONAL_CLEAN\"},'Ứng viên'[Tập trạm]),\"Best\",MAX('Ứng viên'[Dân số tăng thêm])) ORDER BY 'Ứng viên'[Bán kính]",
+    "EVALUATE ROW(\"StationAG\",CALCULATE([Số trạm],'Hạ tầng'[Tỉnh]=\"Tỉnh An Giang\"),\"ComparisonRows\",COUNTROWS('So sánh'),\"CandidateRows\",COUNTROWS('Ứng viên'),\"Cells\",COUNTROWS('Ô bao phủ'),\"Activity\",COUNTROWS('Hoạt động'))"
+  ]
+}

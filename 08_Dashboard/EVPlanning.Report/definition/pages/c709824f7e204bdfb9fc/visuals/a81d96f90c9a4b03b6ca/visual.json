@@ -1,16 +1,9 @@
 {
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
   "name": "a81d96f90c9a4b03b6ca",
-  "position": {
-    "x": 18,
-    "y": 618,
-    "width": 1237,
-    "height": 80,
-    "z": 9000,
-    "tabOrder": 9000
-  },
   "visual": {
     "visualType": "textbox",
+    "drillFilterOtherVisuals": true,
     "objects": {
       "general": [
         {
@@ -19,11 +12,11 @@
               {
                 "textRuns": [
                   {
-                    "value": "Tập ứng viên nguồn tạo ở 3 km được giữ cố định ở cả ba bán kính. Mỗi dòng tính độc lập. P được chọn theo dân số tăng thêm nên P ≥ B1 về chỉ tiêu này là hệ quả của tiêu chí chọn.",
+                    "value": "Tập điểm được tạo ở 3 km và giữ cố định. So cùng mã qua ba bán kính để thấy thay đổi về lợi ích và thứ hạng. Hạng 1 có mức tăng lớn nhất.",
                     "textStyle": {
                       "fontSize": "10pt",
                       "fontFamily": "Segoe UI",
-                      "color": "#414141"
+                      "color": "#456276"
                     }
                   }
                 ]
@@ -33,6 +26,46 @@
         }
       ]
     },
-    "drillFilterOtherVisuals": true
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#EDF3F6'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  },
+  "position": {
+    "x": 12,
+    "y": 672,
+    "width": 1256,
+    "height": 43,
+    "z": 20,
+    "tabOrder": 20
   }
 }

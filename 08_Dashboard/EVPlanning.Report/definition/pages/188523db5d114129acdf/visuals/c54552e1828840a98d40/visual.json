@@ -1,16 +1,9 @@
 {
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
   "name": "c54552e1828840a98d40",
-  "position": {
-    "x": 18,
-    "y": 650,
-    "width": 1237,
-    "height": 53,
-    "z": 9000,
-    "tabOrder": 9000
-  },
   "visual": {
     "visualType": "textbox",
+    "drillFilterOtherVisuals": true,
     "objects": {
       "general": [
         {
@@ -19,11 +12,11 @@
               {
                 "textRuns": [
                   {
-                    "value": "Chọn một hoặc nhiều ứng viên để so riêng từng vị trí. Mỗi phương án thêm một trạm. Dân số là phần có dữ liệu trong tỉnh; chưa đánh giá lợi nhuận, mặt bằng hay cấp điện.",
+                    "value": "Chọn các mã để so sánh trong cùng tỉnh và bán kính. Phần phủ thêm và phần trùng cộng lại bằng dân số trong bán kính của từng điểm.",
                     "textStyle": {
                       "fontSize": "10pt",
                       "fontFamily": "Segoe UI",
-                      "color": "#414141"
+                      "color": "#456276"
                     }
                   }
                 ]
@@ -33,6 +26,46 @@
         }
       ]
     },
-    "drillFilterOtherVisuals": true
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#EDF3F6'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  },
+  "position": {
+    "x": 12,
+    "y": 672,
+    "width": 1256,
+    "height": 43,
+    "z": 20,
+    "tabOrder": 20
   }
 }

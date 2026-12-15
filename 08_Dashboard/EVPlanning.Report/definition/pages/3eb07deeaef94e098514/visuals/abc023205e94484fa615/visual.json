@@ -1,16 +1,9 @@
 {
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
   "name": "abc023205e94484fa615",
-  "position": {
-    "x": 18,
-    "y": 662,
-    "width": 1235,
-    "height": 47,
-    "z": 9000,
-    "tabOrder": 9000
-  },
   "visual": {
     "visualType": "textbox",
+    "drillFilterOtherVisuals": true,
     "objects": {
       "general": [
         {
@@ -19,11 +12,11 @@
               {
                 "textRuns": [
                   {
-                    "value": "13–21/07/2026 (UTC+7). Bình quân = tổng xe-giây / tổng giây-trạm quan sát. Mỗi mẫu giữ tối đa 900 giây và dừng ở cuối giờ.",
+                    "value": "Bình quân = tổng xe-giây chia tổng giây-trạm quan sát. Mỗi mẫu được giữ tối đa 900 giây và dừng ở cuối giờ. Số mẫu không phải số lượt sạc.",
                     "textStyle": {
                       "fontSize": "10pt",
                       "fontFamily": "Segoe UI",
-                      "color": "#414141"
+                      "color": "#456276"
                     }
                   }
                 ]
@@ -33,6 +26,46 @@
         }
       ]
     },
-    "drillFilterOtherVisuals": true
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#EDF3F6'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  },
+  "position": {
+    "x": 12,
+    "y": 672,
+    "width": 1256,
+    "height": 43,
+    "z": 20,
+    "tabOrder": 20
   }
 }
